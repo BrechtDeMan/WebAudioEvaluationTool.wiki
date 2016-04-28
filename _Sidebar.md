@@ -3,3 +3,5 @@
 
 # Test setup
 [[Sample rate]]
+[[Local test]]
+[[Remote test]]
