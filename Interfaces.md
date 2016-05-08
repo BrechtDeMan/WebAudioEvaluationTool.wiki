@@ -18,18 +18,18 @@ This section describes the different templates available in the Interfaces folde
 
 Below are a number of established interface types, which are all supported using the templates from the previous section. From [[2](#references)]. 
 
-* **AB Test / Pairwise comparison**~\cite{lipshitz1981great,david1963method}: Two stimuli presented simultaneously, participant selects a preferred stimulus. _(AB)_
-* **ABC/HR (ITU-R BS. 1116)**~\cite{recommendation19971116} (Mean Opinion Score: MOS): each stimulus has a continuous scale (5-1), labeled as Imperceptible, Perceptible but not annoying, Slightly annoying, Annoying, Very annoying.
+* **AB Test / Pairwise comparison**[[4](#references), [5](#references)]: Two stimuli presented simultaneously, participant selects a preferred stimulus. _(AB)_
+* **ABC/HR (ITU-R BS. 1116)** [[6](#references)] (Mean Opinion Score: MOS): each stimulus has a continuous scale (5-1), labeled as Imperceptible, Perceptible but not annoying, Slightly annoying, Annoying, Very annoying.
 * **-50 to 50 Bipolar with reference**: each stimulus has a continuous scale -50 to 50 with default values as 0 in middle and a reference.
-* **Absolute Category Rating (ACR) Scale**~\cite{rec1996p}: Likert but labels are Bad, Poor, Fair, Good, Excellent 
+* **Absolute Category Rating (ACR) Scale** [[7](#references)]: Likert but labels are Bad, Poor, Fair, Good, Excellent 
 * **ABX Test**~\cite{clark1982high}: Two stimuli are presented along with a reference and the participant has to select a preferred stimulus, often the closest to the reference. _(ABX)_
 * **APE**: Multiple stimuli on one or more axes for inter-sample rating. _(APE)_ 
-* **Comparison Category Rating (CCR) Scale**~\cite{rec1996p}: ACR \& DCR but 7 point scale, with reference: Much better, Better, Slightly better, About the same, Slightly worse, Worse, Much worse.
-* **Degredation Category Rating (DCR) Scale**~\cite{rec1996p}: ABC \& Likert but labels are (5) Inaudible, (4) Audible but not annoying, (3) Slightly annoying, (2) Annoying, (1) Very annoying.
+* **Comparison Category Rating (CCR) Scale** [[7](#references)]: ACR \& DCR but 7 point scale, with reference: Much better, Better, Slightly better, About the same, Slightly worse, Worse, Much worse.
+* **Degredation Category Rating (DCR) Scale** [[7](#references)]: ABC \& Likert but labels are (5) Inaudible, (4) Audible but not annoying, (3) Slightly annoying, (2) Annoying, (1) Very annoying.
 * **ITU-R 5 Point Continuous Impairment Scale**~\cite{rec1997bs}: Same as ABC/HR but with a reference.
 * **Likert scale**~\cite{likert1932technique}: each stimulus has a five point scale with values: Strongly agree, Agree, Neutral, Disagree and Strongly disagree.
 * **MUSHRA (ITU-R BS. 1534)**: Multiple stimuli are presented and rated on a continuous scale, which includes a reference, hidden reference and hidden anchors. _(MUSHRA)_
-* **Pairwise Comparison (Better/Worse)**~\cite{david1963method}: every stimulus is rated as being either better or worse than the reference.
+* **Pairwise Comparison (Better/Worse)** [[5](#references)]: every stimulus is rated as being either better or worse than the reference.
 * **Rank Scale**~\cite{pascoe1983evaluation}: stimuli ranked on single horizontal scale, where they are ordered in preference order.
 * **9 Point Hedonic Category Rating Scale**~\cite{peryam1952advanced}: each stimulus has a seven point scale with values: Like extremely, Like very much, Like moderate, Like slightly, Neither like nor dislike, Dislike extremely, Dislike very much, Dislike moderate, Dislike slightly. There is also a provided reference.
 
@@ -47,27 +47,27 @@ Any further files can be loaded here as well, such as css styling files. jQuery 
 
 ## Building the Interface
 
-Your interface file will get loaded automatically when the `interface' attribute of the setup node matches the string in the `loadProjectSpecCallback` function. The following functions must be defined in your interface file. A template file is provided in `interfaces\blank.js`. 
+Your interface file will get loaded automatically when the `interface` attribute of the setup node matches the string in the `loadProjectSpecCallback` function. The following functions must be defined in your interface file. A template file is provided in `interfaces\blank.js`. 
 
 * **`loadInterface`** - Called once when the document is parsed. This creates any necessary bindings, such as to the metric collection classes and any check commands. Here you can also start the structure for your test such as placing in any common nodes (such as the title and empty divs to drop content into later).
-* **loadTest(audioHolderObject)** - Called for each page load. The audioHolderObject contains a specification node holding effectively one of the audioHolder nodes.
-* **resizeWindow(event)** - Handle for any window resizing. Simply scale your interface accordingly. This function must be here, but can me an empty function call.
+* **`loadTest(audioHolderObject)`** - Called for each page load. The audioHolderObject contains a specification node holding effectively one of the audioHolder nodes.
+* **`resizeWindow(event)`** - Handle for any window resizing. Simply scale your interface accordingly. This function must be here, but can me an empty function call.
 
-### loadInterface
+### `loadInterface`
 This function is called by the interface once the document has been parsed since some browsers may parse files asynchronously. The best method is simply to put `loadInterface()' at the top of your interface file, therefore when the JavaScript engine is ready the function is called.
 
-By default the HTML file has an element with id ``topLevelBody'' where you can build your interface. Make sure you blank the contents of that object. This function is the perfect time to build any fixed items, such as the page title, session titles, interface buttons (Start, Stop, Submit) and any holding and structure elements for later on.
+By default the HTML file has an element with id `"topLevelBody"` where you can build your interface. Make sure you blank the contents of that object. This function is the perfect time to build any fixed items, such as the page title, session titles, interface buttons (Start, Stop, Submit) and any holding and structure elements for later on.
 
 At the end of the function, insert these two function calls: `testState.initialise()` and `testState.advanceState();`. This will actually begin the test sequence, including the pre-test options (if any are included in the specification document).
 
 ### loadTest(audioHolderObject)
-This function is called on each new test page. It is this functions job to clear out the previous test and set up the new page. Use the function audioEngineContext.newTestPage(); to instruct the audio engine to prepare for a new page. ``audioEngineContext.audioObjects = [];'' will delete any audioObjects, interfaceContext.deleteCommentBoxes(); will delete any comment boxes and interfaceContext.deleteCommentQuestions(); will delete any extra comment boxes specified by commentQuestion nodes.
+This function is called on each new test page. It is this functions job to clear out the previous test and set up the new page. Use the function `audioEngineContext.newTestPage();` to instruct the audio engine to prepare for a new page. `audioEngineContext.audioObjects = [];` will delete any audioObjects, `interfaceContext.deleteCommentBoxes();` will delete any comment boxes and `interfaceContext.deleteCommentQuestions();` will delete any extra comment boxes specified by `commentQuestion` nodes.
 
-This function will need to instruct the audio engine to build each fragment. Just passing the constructor each element from the audioHolderObject will build the track, audioEngineContext.newTrack(element) (where element is the audioHolderObject audio element). This will return a reference to the constructed audioObject. Decoding of the audio will happen asynchronously.
+This function will need to instruct the audio engine to build each fragment. Just passing the constructor each element from the `audioHolderObject` will build the track, `audioEngineContext.newTrack(element)` (where element is the audioHolderObject audio element). This will return a reference to the constructed audioObject. Decoding of the audio will happen asynchronously.
 
-You also need to link audioObject.interfaceDOM with your interface object for that audioObject. The interfaceDOM object has a few default methods. Firstly it must start disabled and become enabled once the audioObject has decoded the audio (function call: enable()). Next it must have a function exportXMLDOM(), this will return the xml node for your interface, however the default is for it to return a value node, with textContent equal to the normalised value. You can perform other functions, but our scripts may not work if something different is specified (as it will breach our results specifications). Finally it must also have a method getValue, which returns the normalised value.
+You also need to link audioObject.interfaceDOM with your interface object for that audioObject. The `interfaceDOM` object has a few default methods. Firstly it must start disabled and become enabled once the audioObject has decoded the audio (function call: `enable()`). Next it must have a function `exportXMLDOM()`, this will return the xml node for your interface, however the default is for it to return a value node, with `textContent` equal to the normalised value. You can perform other functions, but our scripts may not work if something different is specified (as it will breach our results specifications). Finally it must also have a method `getValue`, which returns the normalised value.
 
-It is also the job the interfaceDOM to call any metric collection functions necessary, however some functions may be better placed outside (for example, the APE interface uses drag and drop, therefore the best way was to call the metric functions from the dragEnd function, which is called when the interface object is dropped). Metrics based upon listening are handled by the audioObject. The interfaceDOM object must manage any movement metrics. For a list of valid metrics and their behaviours, look at the project specification document included in the repository/docs location. The same goes for any checks required when pressing the submit button, or any other method to proceed the test state.
+It is also the job the `interfaceDOM` to call any metric collection functions necessary, however some functions may be better placed outside (for example, the APE interface uses drag and drop, therefore the best way was to call the metric functions from the `dragEnd` function, which is called when the interface object is dropped). Metrics based upon listening are handled by the `audioObject`. The `interfaceDOM` object must manage any movement metrics. For a list of valid metrics and their behaviours, look at the project specification document included in the repository/docs location. The same goes for any checks required when pressing the submit button, or any other method to proceed the test state.
 
 
 # References
@@ -77,3 +77,23 @@ It is also the job the interfaceDOM to call any metric collection functions nece
 [2] Nicholas Jillings, Brecht De Man, David Moffat, Joshua D. Reiss and Ryan Stables "[Web Audio Evaluation Tool: A framework for subjective assessment of audio](https://smartech.gatech.edu/bitstream/handle/1853/54595/WAC2016-67.pdf)," 2nd Web Audio Conference, April 2016.
 
 [3] Method for the subjective assessment of intermediate quality level of coding systems. Recommendation ITU-R BS.1534-1, 2003.
+
+[4] S. P. Lipshitz and J. Vanderkooy, "The Great Debate: Subjective evaluation," Journal of the Audio Engineering Society, vol. 29, no. 7/8, pp. 482–491, 1981.
+
+[5] H. A. David, The method of paired comparisons, vol. 12. DTIC Document, 1963.
+
+[6] “Recommendation ITU-R BS. 1116-1: Methods for the subjective assessment of small impairments in audio systems including multichannel sound systems,” International Telecommunication Union, 1997.
+
+[7] “Recommendation ITU-T P. 800: Methods for subjective determination of transmission quality,” International Telecommunication Union, 1996.
+
+[8] D. Clark, “High-resolution subjective testing using a double-blind comparator,” Jour- nal of the AES, vol. 30, no. 5, pp. 330–338, 1982.
+
+[9] “Recommendation ITU-R BS. 562-3: Subjective assessment of sound quality,” International Telecommunication Union, 1997.
+
+[10] R. Likert, “A technique for the measurement of attitudes,” Archives of Psychology, 1932.
+
+[11] “Recommendation ITU-R BS.1534-1: Method for the subjective assessment of inter- mediate quality levels of coding systems,” International Telecommunication Union, 2003.
+
+[12] G. C. Pascoe and C. C. Attkisson, “The evaluation ranking scale: A new methodology for assessing satisfaction,” Evaluation and program planning, vol. 6, no. 3, pp. 335–347, 1983.
+
+[13] D. R. Peryam and N. F. Girardot, “Advanced taste-test method,” Food Engineering, vol. 24, no. 7, pp. 58–61, 1952.
