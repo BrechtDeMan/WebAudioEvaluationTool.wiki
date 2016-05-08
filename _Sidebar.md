@@ -7,3 +7,12 @@
 [[Local test]]
 
 [[Remote test]]
+
+# Specifications
+[[Interfaces]]
+
+[[Configuration XML specification]]
+
+[[Result XML specification]]
+
+[[Features]]
