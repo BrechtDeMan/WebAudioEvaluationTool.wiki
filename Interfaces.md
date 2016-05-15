@@ -22,16 +22,16 @@ Below are a number of established interface types, which are all supported using
 * **ABC/HR (ITU-R BS. 1116)** [[6](#references)] (Mean Opinion Score: MOS): each stimulus has a continuous scale (5-1), labeled as Imperceptible, Perceptible but not annoying, Slightly annoying, Annoying, Very annoying.
 * **-50 to 50 Bipolar with reference**: each stimulus has a continuous scale -50 to 50 with default values as 0 in middle and a reference.
 * **Absolute Category Rating (ACR) Scale** [[7](#references)]: Likert but labels are Bad, Poor, Fair, Good, Excellent 
-* **ABX Test**~\cite{clark1982high}: Two stimuli are presented along with a reference and the participant has to select a preferred stimulus, often the closest to the reference. _(ABX)_
-* **APE**: Multiple stimuli on one or more axes for inter-sample rating. _(APE)_ 
+* **ABX Test** [[8](#references)]: Two stimuli are presented along with a reference and the participant has to select a preferred stimulus, often the closest to the reference. _(ABX)_
+* **APE** [[1](#references)]: Multiple stimuli on one or more axes for inter-sample rating. _(APE)_ 
 * **Comparison Category Rating (CCR) Scale** [[7](#references)]: ACR \& DCR but 7 point scale, with reference: Much better, Better, Slightly better, About the same, Slightly worse, Worse, Much worse.
 * **Degredation Category Rating (DCR) Scale** [[7](#references)]: ABC \& Likert but labels are (5) Inaudible, (4) Audible but not annoying, (3) Slightly annoying, (2) Annoying, (1) Very annoying.
-* **ITU-R 5 Point Continuous Impairment Scale**~\cite{rec1997bs}: Same as ABC/HR but with a reference.
-* **Likert scale**~\cite{likert1932technique}: each stimulus has a five point scale with values: Strongly agree, Agree, Neutral, Disagree and Strongly disagree.
-* **MUSHRA (ITU-R BS. 1534)**: Multiple stimuli are presented and rated on a continuous scale, which includes a reference, hidden reference and hidden anchors. _(MUSHRA)_
+* **ITU-R 5 Point Continuous Impairment Scale** [[9](#references)]: Same as ABC/HR but with a reference.
+* **Likert scale** [[10](#references)]: each stimulus has a five point scale with values: Strongly agree, Agree, Neutral, Disagree and Strongly disagree.
+* **MUSHRA (ITU-R BS. 1534)** [[3](#references)]: Multiple stimuli are presented and rated on a continuous scale, which includes a reference, hidden reference and hidden anchors. _(MUSHRA)_
 * **Pairwise Comparison (Better/Worse)** [[5](#references)]: every stimulus is rated as being either better or worse than the reference.
-* **Rank Scale**~\cite{pascoe1983evaluation}: stimuli ranked on single horizontal scale, where they are ordered in preference order.
-* **9 Point Hedonic Category Rating Scale**~\cite{peryam1952advanced}: each stimulus has a seven point scale with values: Like extremely, Like very much, Like moderate, Like slightly, Neither like nor dislike, Dislike extremely, Dislike very much, Dislike moderate, Dislike slightly. There is also a provided reference.
+* **Rank Scale** [[12](#references)]: stimuli ranked on single horizontal scale, where they are ordered in preference order.
+* **9 Point Hedonic Category Rating Scale** [[13](#references)]: each stimulus has a seven point scale with values: Like extremely, Like very much, Like moderate, Like slightly, Neither like nor dislike, Dislike extremely, Dislike very much, Dislike moderate, Dislike slightly. There is also a provided reference.
 
 # Build your own interface
 
@@ -72,13 +72,13 @@ It is also the job the `interfaceDOM` to call any metric collection functions ne
 
 # References
 
-[1] Brecht De Man and Joshua D. Reiss, "[APE: Audio perceptual evaluation toolbox for MATLAB](http://www.aes.org/e-lib/browse.cfm?elib=17160)," 136th Convention of the Audio Engineering Society, April 2014.
+[1] Brecht De Man and Joshua D. Reiss, “[APE: Audio perceptual evaluation toolbox for MATLAB](http://www.aes.org/e-lib/browse.cfm?elib=17160),” 136th Convention of the Audio Engineering Society, April 2014.
 
-[2] Nicholas Jillings, Brecht De Man, David Moffat, Joshua D. Reiss and Ryan Stables "[Web Audio Evaluation Tool: A framework for subjective assessment of audio](https://smartech.gatech.edu/bitstream/handle/1853/54595/WAC2016-67.pdf)," 2nd Web Audio Conference, April 2016.
+[2] Nicholas Jillings, Brecht De Man, David Moffat, Joshua D. Reiss and Ryan Stables “[Web Audio Evaluation Tool: A framework for subjective assessment of audio](https://smartech.gatech.edu/bitstream/handle/1853/54595/WAC2016-67.pdf),” 2nd Web Audio Conference, April 2016.
 
-[3] Method for the subjective assessment of intermediate quality level of coding systems. Recommendation ITU-R BS.1534-1, 2003.
+[3] “Recommendation ITU-R BS.1534-1: Method for the subjective assessment of intermediate quality level of coding systems”, International Telecommunication Union, 2003.
 
-[4] S. P. Lipshitz and J. Vanderkooy, "The Great Debate: Subjective evaluation," Journal of the Audio Engineering Society, vol. 29, no. 7/8, pp. 482–491, 1981.
+[4] S. P. Lipshitz and J. Vanderkooy, “The Great Debate: Subjective evaluation,” Journal of the Audio Engineering Society, vol. 29, no. 7/8, pp. 482–491, 1981.
 
 [5] H. A. David, The method of paired comparisons, vol. 12. DTIC Document, 1963.
 
@@ -86,13 +86,13 @@ It is also the job the `interfaceDOM` to call any metric collection functions ne
 
 [7] “Recommendation ITU-T P. 800: Methods for subjective determination of transmission quality,” International Telecommunication Union, 1996.
 
-[8] D. Clark, “High-resolution subjective testing using a double-blind comparator,” Jour- nal of the AES, vol. 30, no. 5, pp. 330–338, 1982.
+[8] D. Clark, “High-resolution subjective testing using a double-blind comparator,” Journal of the Audio Engineering Society, vol. 30, no. 5, pp. 330–338, 1982.
 
 [9] “Recommendation ITU-R BS. 562-3: Subjective assessment of sound quality,” International Telecommunication Union, 1997.
 
 [10] R. Likert, “A technique for the measurement of attitudes,” Archives of Psychology, 1932.
 
-[11] “Recommendation ITU-R BS.1534-1: Method for the subjective assessment of inter- mediate quality levels of coding systems,” International Telecommunication Union, 2003.
+[11] “Recommendation ITU-R BS.1534-1: Method for the subjective assessment of intermediate quality levels of coding systems,” International Telecommunication Union, 2003.
 
 [12] G. C. Pascoe and C. C. Attkisson, “The evaluation ranking scale: A new methodology for assessing satisfaction,” Evaluation and program planning, vol. 6, no. 3, pp. 335–347, 1983.
 
