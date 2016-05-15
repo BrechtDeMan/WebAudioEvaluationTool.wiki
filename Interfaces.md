@@ -18,8 +18,8 @@ This section describes the different templates available in the Interfaces folde
 
 Below are a number of established interface types, which are all supported using the templates from the previous section. From [[2](#references)]. 
 
-* **AB Test / Pairwise comparison**[[4](#references), [5](#references)]: Two stimuli presented simultaneously, participant selects a preferred stimulus. _(AB)_
-* **ABC/HR (ITU-R BS. 1116)** [[6](#references)] (Mean Opinion Score: MOS): each stimulus has a continuous scale (5-1), labeled as Imperceptible, Perceptible but not annoying, Slightly annoying, Annoying, Very annoying.
+* **AB Test / Pairwise comparison** [[4](#references), [5](#references)]: Two stimuli presented simultaneously, participant selects a preferred stimulus. _(AB)_
+* **ABC/HR (ITU-R BS. 1116)** (Mean Opinion Score: MOS) [[6](#references)]: each stimulus has a continuous scale (5-1), labeled as Imperceptible, Perceptible but not annoying, Slightly annoying, Annoying, Very annoying.
 * **-50 to 50 Bipolar with reference**: each stimulus has a continuous scale -50 to 50 with default values as 0 in middle and a reference.
 * **Absolute Category Rating (ACR) Scale** [[7](#references)]: Likert but labels are Bad, Poor, Fair, Good, Excellent 
 * **ABX Test** [[8](#references)]: Two stimuli are presented along with a reference and the participant has to select a preferred stimulus, often the closest to the reference. _(ABX)_
