@@ -2,11 +2,11 @@
 [[Quick start]]
 
 # Test setup
-[[Sample rate]]
-
 [[Local test]]
 
 [[Remote test]]
+
+[[Sample rate]]
 
 # Specifications
 [[Interfaces]]
