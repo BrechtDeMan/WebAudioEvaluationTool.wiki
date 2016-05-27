@@ -8,9 +8,17 @@
 
 [[XML specification]]
 
+[[Test create tool]]
+
 # Test setup
 [[Local test]]
 
 [[Remote test]]
 
 [[Sample rate]]
+
+# Other
+
+[[Analysis and diagnostics]]
+
+[[Troubleshooting]]
