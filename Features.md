@@ -76,37 +76,45 @@ When in doubt, err on the inclusive side, as one never knows which information i
 ## Time test duration
 
 `testTimer`
+
 One per test page. Presents the total test time from the first playback on the test page to the submission of the test page (excluding test time of the pre-/post-test surveys). This is presented in the results as `<metricresult id="testTime"> 8.60299319727892 </metricresult>`. The time is in seconds.
 
 
 ## Time fragment playback
 
 `elementTimer`
+
 One per audio fragment per test page. This totals up the entire time the audio fragment has been listened to in this test and presented `<metricresult name="enableElementTimer"> 1.0042630385487428 </metricresult>`. The time is in seconds.
 
 ## Initial positions
 
 `elementInitialPosition`
+
 One per audio fragment per test page. Tracks the initial position of the sliders, especially
 relevant when these are randomised. Example result `<metricresult name="elementInitialPosition"> 0.8395522388059702 </metricresult>`.
 
 ## Track movements
 
 `elementTracker`
+
 One per audio fragment per test page. Tracks the movement of each interface object. Each movement event has the time it occured at and the new value.
 
 ## Which fragments listened to
 
 `elementFlagListenedTo`
+
 One per audio fragment per test page. Boolean response, set to true if listened to.
 
 ## Which fragments moved
 
 `elementFlagMoved`
+
 One per audio fragment per test page. Binary check whether or not a the marker corresponding with a particular fragment was moved at all throughout the experiment.
 
 ## Listening events
+
 `elementListenTracker`
+
 One per audio fragment per test page. Tracks the playback events of each audio element, logging both the time in the test when playback started and stopped (`testtime`), and the corresponding start and stop time of the `audioelement`'s buffer (`buffertime`). 
 
 
@@ -116,14 +124,17 @@ The audio elements, `<audioelement>` have the attribute `type`, which defaults t
 
 ## Outside reference
 `type="outside-reference"`
+
 This will place the object in a separate playback element clearly labelled as an outside reference. This is exempt of any movement checks but will still be included in any listening checks.
 
 ## Hidden reference
 `type="reference"`
+
 The element will still be randomised as normal (if selected) and presented to the user. However, the element will have the ‘reference’ type in the results to quickly find it. The reference can be forced to be above a value before completing the test page by setting the attribute 'marker' to be a value between 0 and 100 representing the integer value position it must be equal to or above.
 
 ## Hidden anchor
 `type="anchor"`
+
 The element will still be randomised as normal (if selected) and presented to the user. However the element will have the 'anchor' type in the results to quickly find it. The anchor can be forced to be below a value before completing the test page by setting the attribute ‘marker’ to be a value between 0 and 100 representing the integer value position it must be equal to or below. 
 
 # Checks
