@@ -4,35 +4,38 @@ Unless otherwise specified, each feature described here is optional, i.e. it can
 
 As the example projects (in `./tests/examples/`) showcase all of these features, please refer to the configuration XML documents for a demonstration of how to enable and adjust them.
 
+See [[XML specification]] for the full specification. 
+
 # Interface options
 
 The interface node has children of interface options which are used to specify modifications to the test environment. These are divided into two catagories: check and show. Check are used to specify conditions which must be met before a page can be completed, these include checking all fragments have been played or checking all fragments have a comment and so on. Show is used to show an optional on page element or control, such as the playhead or master volume.
 Check items have the attribute “type” set to “check”. The following list gives the string to give the “name” attribute along with a description of the check.
-• fragmentPlayed: Checks that all fragments have been at least partially played
-• fragmentFullPlayback: Checks that all fragments have been fully played. NOTE: This will always clear if the page is looping as it is not possible to know every sample has been played.
-• fragmentMoved: Checks that all fragments have been moved. This is interface de- pendent, for instance on AB this will always clear as there is no movement.
-• fragmentComments: Cheks that all fragments have a comment. Will clear if there are no on page comments but with a console warning.
-• scalerange: Has two extra attributes “min” and “max”. Checks that at least one element is below the min value and one element is above the max value.
+* `fragmentPlayed`: Checks that all fragments have been at least partially played
+* `fragmentFullPlayback`: Checks that all fragments have been fully played. NOTE: This will always clear if the page is looping as it is not possible to know every sample has been played.
+* `fragmentMoved`: Checks that all fragments have been moved. This is interface de- pendent, for instance on AB this will always clear as there is no movement.
+* `fragmentComments`: Cheks that all fragments have a comment. Will clear if there are no on page comments but with a console warning.
+* `scalerange`: Has two extra attributes “min” and “max”. Checks that at least one element is below the min value and one element is above the max value.
 Show items have the attribute “type” set to “show”. The following list gives the string to give the “name” attribute along with a description.
-• playhead: Shows the playhead to the end user indicating where in the file they are currently listening
-• page-count: Shows the current test page number and the total number of test pages.
-• volume: Shows a master volume control to the user to manipulate the output gain of the page. This is tracked.
+* `playhead`: Shows the playhead to the end user indicating where in the file they are currently listening
+* `page-count`: Shows the current test page number and the total number of test pages.
+* `volume`: Shows a master volume control to the user to manipulate the output gain of the page. This is tracked.
 
 ## Multiple scales 
 In the case of multiple rating scales, e.g. when the stimuli are to be rated in terms of attributes ‘timbre’ and ‘spatial impression’, multiple interface nodes will have to be added, each specifying the title and annotations.
-This is where the interface’s name attribute is particularly important: use this to re- trieve the rating values, comments and metrics associated with the specified interface. If none is given, you can still use the automatically given interface-id, which is the in- terface number starting with 0 and corresponding to the order in which the rating scales appear.
+This is where the interface’s name attribute is particularly important: use this to retrieve the rating values, comments and metrics associated with the specified interface. If none is given, you can still use the automatically given interface-id, which is the interface number starting with 0 and corresponding to the order in which the rating scales appear.
 
 # Randomisation
 
 ## Randomisation of configuration XML files
 
-The python server has a special function to automatically cycle through a list of test pages. Instead of directly requesting an XML, simply setting the url item in the browser URL to `pseudo.xml` will cycle through a list of XMLs. These XMLs must be in the local directory called `./pseudo/`.
+The Python server has a special function to automatically cycle through a list of test pages. Instead of directly requesting an XML, simply setting the url item in the browser URL to `pseudo.xml` will cycle through a list of XMLs. These XMLs must be in the local directory called `./pseudo/`.
 
 ## Randomisation of page order
 
 The page order randomisation is set by the <setup> node attribute randomise-order, for example `<setup ... randomise-order="true">...</setup>` will randomise the test page order. When not set, the default is to **not** randomise the test page order. 
 
 ## Randomisation of axis order
+(TBA)
 
 ## Randomisation of fragment order
 
