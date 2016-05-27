@@ -11,8 +11,8 @@
 # Specifications
 [[Interfaces]]
 
+[[Features]]
+
 [[Configuration XML specification]]
 
 [[Result XML specification]]
-
-[[Features]]
