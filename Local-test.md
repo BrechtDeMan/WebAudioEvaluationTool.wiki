@@ -22,9 +22,9 @@ On OS X 10.10 or newer, you may get a dialogue asking if Python can accept incom
 
 To start the test, open the browser and type 
 				
-    localhost:8000
+    localhost:8000/test.html?url=your-test.xml
 
-and hit enter. The test should start:
+(where `your-test.xml` is the path to the test configuration XML file) and hit enter. The test should start:
 
 [[https://github.com/BrechtDeMan/WebAudioEvaluationTool/blob/master/docs/Instructions/img/test.png]]
 
@@ -49,9 +49,9 @@ You can leave this running throughout the different experiments (i.e. leave the 
 
 To start the test, open the browser and type 
 				
-    localhost:8000
-		
-and hit enter. The test should start:
+    localhost:8000/test.html?url=your-test.xml
+
+(where `your-test.xml` is the path to the test configuration XML file) and hit enter. The test should start:
 		
 [[https://github.com/BrechtDeMan/WebAudioEvaluationTool/blob/master/docs/Instructions/img/test.png]]
                     
