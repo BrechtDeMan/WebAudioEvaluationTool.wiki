@@ -13,6 +13,4 @@
 
 [[Features]]
 
-[[Configuration XML specification]]
-
-[[Result XML specification]]
+[[XML specification]]
