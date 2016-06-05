@@ -6,3 +6,6 @@ This wiki aims to provide an overview of all features and how to use them. Howev
 * Save your test file in the folder _/tests/_.
 * Your test will be live at _[web server address]/test.html?url=tests/[testname].xml_. 
 If you are not using a web server, you can simulate one locally by running _python/pythonServer.py_ (requires Python), after which you can access the test at _http://localhost:8000/test.html?url=tests/[testname].xml_. 
+
+The video below takes you through a complete, real time test setup in under five minutes. 
+[![Web Audio Evaluation Tool test setup](https://img.youtube.com/vi/T_rwE6Gt9sI/0.jpg)](https://www.youtube.com/watch?v=T_rwE6Gt9sI)
