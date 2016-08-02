@@ -12,7 +12,7 @@
 
 [[Test create tool]]
 
-# Test setup
+# Running a test
 [[Local test]]
 
 [[Remote test]]
