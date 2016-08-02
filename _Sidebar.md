@@ -3,10 +3,10 @@
 
 [[Browser benefits]]
 
+[[Features]]
+
 # Test design
 [[Interfaces]]
-
-[[Features]]
 
 [[XML specification]]
 
