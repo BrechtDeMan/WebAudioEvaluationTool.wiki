@@ -26,12 +26,16 @@ Furthermore, a tool like the Web Audio Evaluation Tool has many safeguards to co
 * **Survey questions** Most relevant background information on the participant's background and playback system can be captured by well-phrased survey questions, which can be incorporated at the start or end of the test. 
 
 
-[1] M. Cartwright, B. Pardo, G. Mysore and M. Hoffman, “Fast and Easy Crowdsourced Perceptual Audio Evaluation,” ICASSP, 2016.
+[1] M. Cartwright, B. Pardo, G. Mysore and M. Hoffman, “[Fast and Easy Crowdsourced Perceptual Audio Evaluation](http://music.cs.northwestern.edu/publications/cartwright_etal_icassp2016.pdf),” ICASSP, 2016.
 
-[2] M. Schoeffer, F.-R. Stöter, H. Bayerlein, B. Edler and J. Herre, “An Experiment about Estimating the Number of Instruments in Polyphonic Music: A Comparison Between Internet and Laboratory Results,” ISMIR, 2013.
+[2] M. Schoeffer, F.-R. Stöter, H. Bayerlein, B. Edler and J. Herre, “[An Experiment about Estimating the Number of Instruments in Polyphonic Music: A Comparison Between Internet and Laboratory Results](http://www.ppgia.pucpr.br/ismir2013/wp-content/uploads/2013/09/59_Paper.pdf),” ISMIR, 2013.
 
+* * * 
 
 ## Cross-platform, no third-party software needed
+
+<img src="https://github.com/BrechtDeMan/WebAudioEvaluationTool/blob/3157abd3d002304de2ce0a48f6318dc34c045e57/docs/Instructions/img/pcvsmacvslinux.jpg" width="500"><br />
+[<sub><i>Source: Sewell Support</i></sub>](http://sewellsupport.com/PC-vs-Mac-vs-Linux.aspx)
 
 Listening test interfaces can be hard to design, with many factors to take into account. On top of that it may not always be possible to use your personal machine for (all) your listening tests, even when all your tests are 'local'. 
 
@@ -43,8 +47,12 @@ This has been the single most important driving factor behind the development of
 
 In contrast, a browser-based tool typically works on any machine and operating system that supports the browsers it was designed for. In the case of the Web Audio Evaluation Tool, this means Firefox, Chrome, Edge, Safari, ... Essentially [every browser which supports the Web Audio API](http://caniuse.com/#feat=audio-api). 
 
+* * * 
 
 ## Multiple machines with centralised results collection
+
+![Central server](http://jaxonraye.com/Images/service/hosting-cloud-computing.jpg)<br />
+[<sub><i>Source: jaxonraye.com</i></sub>](http://jaxonraye.com/services/hosting-cloud-server)
 
 Another benefit of a browser-based listening test, again regardless of whether your test takes place 'locally' or 'remotely', is the possibility of easy, centralised collection of results of these tests. Not only is this more elegant than fetching every test result with a USB drive (from any number of computers you are using), but it is also much safer to save the result to your own server straight away. If you are more paranoid (which is encouraged in the case of listening tests), you can then back up this server continually for redundancy. 
 
@@ -52,11 +60,18 @@ In the case of the Web Audio Evaluation Tool, you just put the test on a (local 
 Others have put the test on a regular file server (not web server) and run the included Python server emulator script `python/pythonServer.py` from the test computer. The results are then stored to the file server, which can be your personal machine on the same network. 
 Intermediate versions of the results are stored as well, so that an outage of the test computer means the results are not lost in the event of a computer crash, a human error or a forgotten dentist appointment. The test can be resumed at any point. 
 
+<img src="https://github.com/BrechtDeMan/WebAudioEvaluationTool/blob/3157abd3d002304de2ce0a48f6318dc34c045e57/docs/Instructions/img/mat.JPG" width="500"><br />
+<sub><i>Multiple participants using the Web Audio Evaluation Tool at the same time, at Queen Mary University of London.</i></sub>
 
+
+* * * 
 
 ## Leveraging other web technologies
 
-Finally, any listening test which is essentially a website, can be integrated within other sites or enhanced with any kind of web technologies. We have already seen clever use of YouTube videos as instructions or HTML index pages tracking progressions through a series of tests. 
+<img src="https://media.licdn.com/mpr/mpr/AAEAAQAAAAAAAAWHAAAAJDI4YjNkOWM0LTJlNTItNDE4Ni05M2ZlLTQ3NDQ2ZGRkYzU5MA.png" width="500"><br />
+[<sub><i>Source: LinkedIn</i></sub>](https://www.linkedin.com/pulse/testing-web-services-api-soapui-part-1-introduction-shirish-kawatkar)
+
+Finally, any listening test which is essentially a website, can be integrated within other sites or enhanced with any kind of web technologies. We have already seen clever use of YouTube videos as instructions or HTML index pages tracking progression through a series of tests. 
 
 The Web Audio Evaluation Tool seeks to facilitate this by providing the optional `returnURL` attribute, which specifies the page the participant is redirected to upon completion of the test. This page can be anything from a Doodle to schedule the next test session, an Amazon voucher, a reward cat video, to a secret Eventbrite page for a test participant party. 
 
@@ -64,4 +79,3 @@ The Web Audio Evaluation Tool seeks to facilitate this by providing the optional
 ***
 
 Are there any other benefits to using a browser-based tool for your listening tests? Please let us know! 
-
