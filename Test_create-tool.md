@@ -1,5 +1,4 @@
-We provide a test creation tool, available in the directory `test_create`. 
-This tool is a self-contained web page, so doubling clicking will launch the page in your system default browser.
+We provide a test creation tool, in the form of a self-contained web page called `test_create.html`. Double clicking it will launch the page in your system default browser. 
 
 The test creation tool can help you build a simple test within minutes, by guiding you through a simple form. 
 
