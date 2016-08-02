@@ -1,7 +1,7 @@
 # Overview
 [[Quick start]]
 
-[[Why browser‐based listening tests?]]
+[[Browser benefits]]
 
 # Test design
 [[Interfaces]]
