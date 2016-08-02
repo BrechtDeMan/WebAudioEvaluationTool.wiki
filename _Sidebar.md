@@ -10,7 +10,7 @@
 
 [[XML specification]]
 
-[[Test create tool]]
+[[Test_create tool]]
 
 # Running a test
 [[Local test]]
