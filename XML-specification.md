@@ -179,7 +179,6 @@ The only other type of first level child nodes, `<page>`, tags specify the test 
 * `id`: ID, mandatory. A string which must be unique across the entire XML. It is used to identify the page on test completion as pages are returned in the results in the order they appeared, not specified.
 * `hostURL`: URL, mandatory. Used in conjuction with the `<audioelement>` url to specify where the audio files are located. For instance if all your files are in the directory `./test/` you can set this attribute to `"/test/"` and the `<audioelement>` url attribute only needs to file name. Set to `""` if no `hostURL` prefix desired.
 * `randomiseOrder`: Boolean, optional. If true the audio fragments are presented randomly rather than the order specified. Default is false.
-* `initial-position`
 * `repeatCount`: non-negative integer, optional. Specify the number of times to repeat the test page (re-present). Each presentation will appear as an individual page in the results. Default is 0.
 * `loop`: Boolean, optional. If true, the audio elements will loop to the beginning when reaching the end of the fragment. Default is false.
 * `synchronous`: Boolean, optional. If true, the audio elements will play synchronously with each other. This means that if sample A is at 5.1 seconds when sample B is clicked, sample B will start playing immediately from 5.1 seconds as well. If the samples are similar, this results in seamless crossover between the different versions. Default is false.
