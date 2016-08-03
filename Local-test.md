@@ -51,9 +51,7 @@ To start the test, open the browser and type
 				
     localhost:8000/test.html?url=your-test.xml
 
-(where `your-test.xml` is the path to the test configuration XML file) and hit enter. The test should start:
-		
-[[https://github.com/BrechtDeMan/WebAudioEvaluationTool/blob/master/docs/Instructions/img/test.png]]
+(where `your-test.xml` is the path to the test configuration XML file) and hit enter. The test should start.
                     
 If at any point in the test the participant reports weird behaviour or an error of some kind, or the test needs to be interrupted, please notify the experimenter and/or refer to the [[Troubleshooting]] section.
 		
