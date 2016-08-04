@@ -13,6 +13,7 @@ This section describes the different templates available in the Interfaces folde
 * **Discrete** Each audio element is given a discrete set of values based on the number of slider options specified. For instance, Likert specifies 5 values and therefore each audio element must be one of those 5 values.
 * **Horizontal sliders** Creates the same interfaces as MUSHRA except the sliders are horizontal, not vertical.
 * **MUSHRA** This is a straightforward implementation of [[3](#references)], especially common for the rating of audio quality, for instance for the evaluation of audio codecs. This can also operate any vertical slider style test and does not necessarily have to match the MUSHRA specification.
+* **Timeline** Each audio element is presented with a clickable waveform of itself. When clicked on, a comment box is generated tied to the clicked position in the audio stream, allowing comments to be directly tied to a position in the audio. There is no unit or value returned for this but can be used for classification tasks, annotation or even precision/recall style tests.
 
 # Examples
 
