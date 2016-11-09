@@ -56,8 +56,9 @@ The first child node, `<setup>`, specifies any one-off and global parameters. It
 * `sampleRate`: positive integer, optional. If set, the sample rate reported by the Web Audio API must match this number. See [[Sample rate]].
 * `calibration`: boolean, optional. If true, a simple hearing test is presented to user to gather system frequency response (DAC, listening device and subject hearing). Default is false.
 * `crossFade`: decimal greater than or equal to 0.0, optional. Define the crossFade between fragments when clicked, in seconds. Default is 0.0s.
-* `preSilence`: decimal greater than or equal to 0.0, optional. Add a portion of silence to all elements in the test at the beginning of the buffer, in seconds. Default is 0.0s
-* `postSilence`: decimal greater than or equal to 0.0, optional. Add a portion of silence to all elements in the test at the end of the buffer, in seconds. Default is 0.0s
+* `preSilence`: decimal greater than or equal to 0.0, optional. Add a portion of silence to all elements in the test at the beginning of the buffer, in seconds. Default is 0.0s.
+* `postSilence`: decimal greater than or equal to 0.0, optional. Add a portion of silence to all elements in the test at the end of the buffer, in seconds. Default is 0.0s.
+* `playOne`: boolean, optional. Only allow playback of one fragment at a time in its entirety.
 
 The `<setup>` node takes the following child nodes, note these must appear in this order:
 * [`<survey>`](#survey-survey): Optional, maximum 2 occurrences. 
