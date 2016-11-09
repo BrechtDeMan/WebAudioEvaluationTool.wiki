@@ -25,6 +25,7 @@ This data can then be used for any purpose, as well as visualised automatically 
 
 ![Timeline](https://github.com/BrechtDeMan/WebAudioEvaluationTool/blob/master/docs/WAC2016/img/timeline.png)
 
+
 # In-browser analysis
 
 The XML results files provide a convenient data structure which can be used in virtually any data processing workflow. However, those who are satisfied with a simple box plot, pie chart, or confidence interval display of test results, can visualise all results within the browser. Additionally, some Python scripts are included to quickly generate graphs. 
@@ -53,9 +54,13 @@ If you want to allow participants to change the listening level throughout the t
 When this is activated, the samples are synchronised so that when sample A is at the 5.1 second mark when switching to sample B, sample B starts playing from exactly 5.1 seconds onwards (as opposed to from the start, i.e. 0.0 seconds). 
 This is especially relevant when the stimuli being compared are different versions of the same source, and longer than a few seconds. 
 
+The implementation here allows for seamless switching between fragments. The Web Audio API makes it possible for us to play all stimuli at the same time, and mute/solo the selected one only, then toggle rapidly to the next selected stimulus. 
+
 There are two major advantages to time-aligned switching: 
 * When switching between two samples, only the differing attributes change and not the source material and its position (i.e. the brightness of the same music excerpt).
 * There is no excessive focus on the first few seconds of the excerpt, which would be the case when quickly switching between a few different samples. 
+
+Switching can also [be disabled altogether](https://github.com/BrechtDeMan/WebAudioEvaluationTool/wiki/XML-specification#setup-setup), forcing subjects to let a fragment finish playback (or interrupt manually) before being able to audition another fragment. 
 
 # Looping
 
