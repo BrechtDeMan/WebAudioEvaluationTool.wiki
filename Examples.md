@@ -17,7 +17,13 @@ These all use the test stimuli (of a [woman saying numbers from zero to nine](ht
 
 These are examples of real-life listening tests by various researchers. 
 
-* [Evaluation of mixes](http://webprojects.eecs.qmul.ac.uk/bdm30/mixevaluation/test.html?url=CC.xml) - Subjective rating and description of different mixes of the same song for PhD research undertaken by [Brecht De Man](http://www.brechtdeman.com). Every test is a random selection of four songs without copyright restrictions from the dataset. Raw tracks, mixes, and Digital Audio Workstation files can be found on the [Open Multitrack Testbed](http://multitrack.eecs.qmul.ac.uk).
-
 If you are using the Web Audio Evaluation Tool for your work, we would love to hear about it. 
-Where possible we are also keen to include it in the list above, when seeking participants or after the experiment is over. 
+Where possible we are also keen to include it in the list above, when seeking participants or after the experiment is over.
+
+## Active
+* [Perception of vocal processing](https://selene.hud.ac.uk/sengapm/webaudioevaluationtool/test.html?url=tests/apmtest_web.xml) - Evaluation of sonic properties of vocal processing in the context of a mix, by Austin Moore at the University of Huddersfield. 
+
+## Recent
+
+* [Evaluation of mixes](http://webprojects.eecs.qmul.ac.uk/bdm30/mixevaluation/test.html?url=CC.xml) - Subjective rating and description of different mixes of the same song for PhD research undertaken by [Brecht De Man](http://www.brechtdeman.com) at the [Centre for Digital Music](http://c4dm.eecs.qmul.ac.uk), [Queen Mary University of London](http://qmul.ac.uk). Every test is a random selection of four songs without copyright restrictions from the dataset. Raw tracks, mixes, and Digital Audio Workstation files can be found on the [Open Multitrack Testbed](http://multitrack.eecs.qmul.ac.uk).
+ 
