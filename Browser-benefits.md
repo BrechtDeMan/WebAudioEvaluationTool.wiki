@@ -30,7 +30,7 @@ Furthermore, a tool like the Web Audio Evaluation Tool has many safeguards to co
 
 [1] M. Cartwright, B. Pardo, G. Mysore and M. Hoffman, “[Fast and Easy Crowdsourced Perceptual Audio Evaluation](http://music.cs.northwestern.edu/publications/cartwright_etal_icassp2016.pdf),” ICASSP, 2016.
 
-[2] M. Schoeffer, F.-R. Stöter, H. Bayerlein, B. Edler and J. Herre, “[An Experiment about Estimating the Number of Instruments in Polyphonic Music: A Comparison Between Internet and Laboratory Results](http://www.ppgia.pucpr.br/ismir2013/wp-content/uploads/2013/09/59_Paper.pdf),” ISMIR, 2013.
+[2] M. Schoeffler, F.-R. Stöter, H. Bayerlein, B. Edler and J. Herre, “[An Experiment about Estimating the Number of Instruments in Polyphonic Music: A Comparison Between Internet and Laboratory Results](http://www.ppgia.pucpr.br/ismir2013/wp-content/uploads/2013/09/59_Paper.pdf),” ISMIR, 2013.
 
 * * * 
 
