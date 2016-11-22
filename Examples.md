@@ -18,12 +18,16 @@ These all use the test stimuli (of a [woman saying numbers from zero to nine](ht
 These are examples of real-life listening tests by various researchers. 
 
 If you are using the Web Audio Evaluation Tool for your work, we would love to hear about it. 
-Where possible we are also keen to include it in the list above, when seeking participants or after the experiment is over.
+Where possible we are also keen to include it in the list below, when seeking participants or after the experiment is over.
+
+**Note: these tests use some past version of the Web Audio Evaluation Tool and may therefore exhibit old bugs or not feature new functionality.**
 
 ## Active
 * [Perception of vocal processing](https://selene.hud.ac.uk/sengapm/webaudioevaluationtool/test.html?url=tests/apmtest_web.xml) - Evaluation of sonic properties of vocal processing in the context of a mix, by Austin Moore at the University of Huddersfield. 
+* ["Sonic Signatures" - Online evaluation of music mixes](http://webprojects.eecs.qmul.ac.uk/bdm30/mixevaluation1.2/test.html?url=salford.xml) - Investigation into the nature of quality perception in mixes of contemporary music, by Alex Wilson from the University of Salford and Brecht De Man from Queen Mary University of London. **Win an Amazon voucher.**
 
 ## Recent
 
 * [Evaluation of mixes](http://webprojects.eecs.qmul.ac.uk/bdm30/mixevaluation/test.html?url=CC.xml) - Subjective rating and description of different mixes of the same song for PhD research undertaken by [Brecht De Man](http://www.brechtdeman.com) at the [Centre for Digital Music](http://c4dm.eecs.qmul.ac.uk), [Queen Mary University of London](http://qmul.ac.uk). Every test is a random selection of four songs without copyright restrictions from the dataset. Raw tracks, mixes, and Digital Audio Workstation files can be found on the [Open Multitrack Testbed](http://multitrack.eecs.qmul.ac.uk).
- 
+* [Realism of sound synthesis](http://webprojects.eecs.qmul.ac.uk/djm31/SynthEval/test.html?url=exper.xml) - evaluate the realism of these synthesised sound effects, an experiment by David Moffat from Queen Mary University of London. 
+* [Aeolian harps](http://webprojects.eecs.qmul.ac.uk/djm31/AeoleanTest2/test.html?url=testPages.xml) - evaluate the plausibility of synthesised aeolian harp sounds, part of research by David Moffat from Queen Mary University of London. 
