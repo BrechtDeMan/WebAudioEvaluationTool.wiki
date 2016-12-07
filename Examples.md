@@ -24,7 +24,8 @@ Where possible we are also keen to include it in the list below, when seeking pa
 
 ## Active
 * [Perception of vocal processing](https://selene.hud.ac.uk/sengapm/webaudioevaluationtool/test.html?url=tests/apmtest_web.xml) - Evaluation of sonic properties of vocal processing in the context of a mix, by Austin Moore at the University of Huddersfield. 
-* ["Sonic Signatures" - Online evaluation of music mixes](http://webprojects.eecs.qmul.ac.uk/bdm30/mixevaluation1.2/test.html?url=salford.xml) - Investigation into the nature of quality perception in mixes of contemporary music, by Alex Wilson from the University of Salford and Brecht De Man from Queen Mary University of London. **Win an Amazon voucher.**
+* ["Sonic Signatures" - Online evaluation of music mixes](http://webprojects.eecs.qmul.ac.uk/bdm30/mixevaluation1.2/test.html?url=salford.xml) - Investigation into the nature of quality perception in mixes of contemporary music, by Alex Wilson from the University of Salford and Brecht De Man from Queen Mary University of London. **Win £30 in Amazon vouchers.**
+* [Commentary balance in noisy environments](http://homepages.cs.ncl.ac.uk/t.walton3/WAET/test.html?url=ts.xml) - Investigating preference of background-foreground audio object balance in the presence of environmental noise. PhD research by Tim Walton from Newcastle University and BBC Research and Development. **Win two £50 Amazon vouchers.**
 
 ## Recent
 
