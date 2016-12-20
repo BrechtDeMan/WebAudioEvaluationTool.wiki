@@ -190,6 +190,7 @@ The only other type of first level child nodes, `<page>`, tags specify the test 
     * `number`: Show natural numbers starting at index 1
     * `letter`: Show letters starting at 'a'
     * `capital`: Show letters starting at 'A'
+    * `samediff`: Show 'same' for first sample and 'different' for second sample, all other samples will have no name - only avaliable on AB tests
 * `poolSize`: non-negative integer, optional. Determine the number of `<audioelement>` nodes to take from those defined. For instance if `poolSize="3"` and there are 4 audio elements, only 3 will actually be loaded and presented to the user.
 * `alwaysInclude`: boolean, optional. If the parent `<setup>` node has `poolSize` set, you can enforce the page to always be selected by setting `alwaysInclude` to true. Default is false. 
 * `preSilence`: decimal greater than or equal to 0.0, optional. Add a portion of silence to all elements in the page at the beginning of the buffer in seconds. Supercedes any value set in `<setup>`. Default is 0.0s. 
