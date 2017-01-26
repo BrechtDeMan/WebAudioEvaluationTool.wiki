@@ -35,12 +35,12 @@ Where possible we are also keen to include it in the list below, when seeking pa
 
 # Who has used this
 
-* Nicholas Jillings, Brecht De Man, David Moffat, Joshua D. Reiss and Ryan Stables, “Web Audio Evaluation Tool: A framework for subjective assessment of audio”, In Proc. 2nd Web Audio Conference, April 2016. [pdf](https://smartech.gatech.edu/bitstream/handle/1853/54595/WAC2016-67.pdf?sequence=1)
+* Nicholas Jillings, Brecht De Man, David Moffat, Joshua D. Reiss and Ryan Stables, *“Web Audio Evaluation Tool: A framework for subjective assessment of audio”*, In Proc. 2nd Web Audio Conference, April 2016. [pdf](https://smartech.gatech.edu/bitstream/handle/1853/54595/WAC2016-67.pdf?sequence=1)
 
-* Lucas Mengual, David Moffat and Joshua D. Reiss, “Modal Synthesis of Weapon Sounds”, In Proc. Audio Engineering Society Conference: 61st International Conference: Audio for Games. Audio Engineering Society, Feb 2016. [pdf](http://davemoffat.com/wp/wp-content/uploads/2016/05/18098.pdf)
+* Lucas Mengual, David Moffat and Joshua D. Reiss, *“Modal Synthesis of Weapon Sounds”*, In Proc. Audio Engineering Society Conference: 61st International Conference: Audio for Games. Audio Engineering Society, Feb 2016. [pdf](http://davemoffat.com/wp/wp-content/uploads/2016/05/18098.pdf)
 
-* Nicholas Jillings, Brecht De Man, David Moffat, Joshua D. Reiss and Ryan Stables, “Subjective comparison of music production practices using the Web Audio Evaluation Tool”, In Proc. 2nd AES Workshop on Intelligent Music Production, September 2016. [pdf](http://c4dm.eecs.qmul.ac.uk/events/wimp2/DeMan-WAET.pdf)
+* Nicholas Jillings, Brecht De Man, David Moffat, Joshua D. Reiss and Ryan Stables, *“Subjective comparison of music production practices using the Web Audio Evaluation Tool”*, In Proc. 2nd AES Workshop on Intelligent Music Production, September 2016. [pdf](http://c4dm.eecs.qmul.ac.uk/events/wimp2/DeMan-WAET.pdf)
 
-* Mehri, Soroush, Kundan Kumar, Ishaan Gulrajani, Rithesh Kumar, Shubham Jain, Jose Sotelo, Aaron Courville, and Yoshua Bengio. "SampleRNN: An Unconditional End-to-End Neural Audio Generation Model." arXiv preprint arXiv:1612.07837 (2016). [pdf](https://arxiv.org/pdf/1612.07837)
+* Mehri, Soroush, Kundan Kumar, Ishaan Gulrajani, Rithesh Kumar, Shubham Jain, Jose Sotelo, Aaron Courville, and Yoshua Bengio. *"SampleRNN: An Unconditional End-to-End Neural Audio Generation Model."* arXiv preprint arXiv:1612.07837 (2016). [pdf](https://arxiv.org/pdf/1612.07837)
 
 
