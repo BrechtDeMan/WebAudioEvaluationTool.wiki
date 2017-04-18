@@ -46,6 +46,6 @@ Where possible we are also keen to include it in the list below, when seeking pa
 
 [5] Emmanouil Theofanis Chourdakis and Joshua D. Reiss, “A machine learning approach to application of intelligent artificial reverberation,” *Journal of the Audio Engineering Society*, vol. 65, January/February 2017. 
 
-[6] Brecht De Man, Kirk McNally and Joshua D. Reiss, “Perceptual Evaluation and Analysis of Reverberation in Multitrack Music Production,” *Journal of the Audio Engineering Society*, vol. 65, January/February 2017. 
+[6] Brecht De Man, Kirk McNally and Joshua D. Reiss, “Perceptual Evaluation and Analysis of Reverberation in Multitrack Music Production,” *Journal of the Audio Engineering Society*, vol. 65, January/February 2017. \[[pdf](http://www.brechtdeman.com/publications/pdf/jaes-DREAMS-hires.pdf)\]
 
 [7] Mehri, Soroush, Kundan Kumar, Ishaan Gulrajani, Rithesh Kumar, Shubham Jain, Jose Sotelo, Aaron Courville, and Yoshua Bengio. "SampleRNN: An Unconditional End-to-End Neural Audio Generation Model." *5th International Conference on Learning Representations (ICLR 2017)*, April 2017. \[[pdf](https://arxiv.org/pdf/1612.07837)\]
