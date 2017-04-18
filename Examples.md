@@ -29,20 +29,23 @@ Where possible we are also keen to include it in the list below, when seeking pa
 
 ## Recent
 
-* [Evaluation of mixes](http://webprojects.eecs.qmul.ac.uk/bdm30/mixevaluation/test.html?url=CC.xml) - Subjective rating and description of different mixes of the same song for PhD research undertaken by [Brecht De Man](http://www.brechtdeman.com) at the [Centre for Digital Music](http://c4dm.eecs.qmul.ac.uk), [Queen Mary University of London](http://qmul.ac.uk). Every test is a random selection of four songs without copyright restrictions from the dataset. Raw tracks, mixes, and Digital Audio Workstation files can be found on the [Open Multitrack Testbed](http://multitrack.eecs.qmul.ac.uk).
+* [Evaluation of mixes](http://webprojects.eecs.qmul.ac.uk/bdm30/mixevaluation/test.html?url=CC.xml) - Subjective rating and description of different mixes of the same song for PhD research undertaken by [Brecht De Man](http://www.brechtdeman.com) at Queen Mary University of London [6]. Every test is a random selection of four songs without copyright restrictions from the dataset. Raw tracks, mixes, and Digital Audio Workstation files can be found on the [Open Multitrack Testbed](http://multitrack.eecs.qmul.ac.uk).
+* [Automatic reverb](http://webprojects.eecs.qmul.ac.uk/adan/WebAudioEvaluationTool/test.html?url=tests/APE_reverbTest.xml) - Evaluation of an automated reverberation effect by Adán L. Benito Temprano at Queen Mary University of London. 
 * [Realism of sound synthesis](http://webprojects.eecs.qmul.ac.uk/djm31/SynthEval/test.html?url=exper.xml) - evaluate the realism of these synthesised sound effects, an experiment by David Moffat from Queen Mary University of London. 
 * [Aeolian harps](http://webprojects.eecs.qmul.ac.uk/djm31/AeoleanTest2/test.html?url=testPages.xml) - evaluate the plausibility of [synthesised aeolian harp sounds](https://intelligentsoundengineering.wordpress.com/2016/11/23/sound-synthesis-of-an-aeolian-harp/), part of research by Rod Selfridge from Queen Mary University of London. 
 
 # References
 
-* Nicholas Jillings, Brecht De Man, David Moffat and Joshua D. Reiss, “Web Audio Evaluation Tool: A browser-based listening test environment,” *12th Sound and Music Computing Conference*, July 2015. \[[pdf](http://smcnetwork.org/system/files/SMC2015_submission_88.pdf)\]
+[1] Nicholas Jillings, Brecht De Man, David Moffat and Joshua D. Reiss, “Web Audio Evaluation Tool: A browser-based listening test environment,” *12th Sound and Music Computing Conference*, July 2015. \[[pdf](http://smcnetwork.org/system/files/SMC2015_submission_88.pdf)\]
 
-* Lucas Mengual, David Moffat and Joshua D. Reiss, “Modal Synthesis of Weapon Sounds,” *Audio Engineering Society Conference: 61st International Conference: Audio for Games*, February 2016. \[[pdf](http://davemoffat.com/wp/wp-content/uploads/2016/05/18098.pdf)\]
+[2] Lucas Mengual, David Moffat and Joshua D. Reiss, “Modal Synthesis of Weapon Sounds,” *Audio Engineering Society Conference: 61st International Conference: Audio for Games*, February 2016. \[[pdf](http://davemoffat.com/wp/wp-content/uploads/2016/05/18098.pdf)\]
 
-* Nicholas Jillings, Brecht De Man, David Moffat, Joshua D. Reiss and Ryan Stables, “Web Audio Evaluation Tool: A framework for subjective assessment of audio,” *2nd Web Audio Conference*, April 2016. \[[pdf](https://smartech.gatech.edu/bitstream/handle/1853/54595/WAC2016-67.pdf?sequence=1)\]
+[3] Nicholas Jillings, Brecht De Man, David Moffat, Joshua D. Reiss and Ryan Stables, “Web Audio Evaluation Tool: A framework for subjective assessment of audio,” *2nd Web Audio Conference*, April 2016. \[[pdf](https://smartech.gatech.edu/bitstream/handle/1853/54595/WAC2016-67.pdf?sequence=1)\]
 
-* Nicholas Jillings, Brecht De Man, David Moffat, Joshua D. Reiss and Ryan Stables, “Subjective comparison of music production practices using the Web Audio Evaluation Tool”, *2nd AES Workshop on Intelligent Music Production*, September 2016. \[[pdf](http://c4dm.eecs.qmul.ac.uk/events/wimp2/DeMan-WAET.pdf)\]
+[4] Nicholas Jillings, Brecht De Man, David Moffat, Joshua D. Reiss and Ryan Stables, “Subjective comparison of music production practices using the Web Audio Evaluation Tool”, *2nd AES Workshop on Intelligent Music Production*, September 2016. \[[pdf](http://c4dm.eecs.qmul.ac.uk/events/wimp2/DeMan-WAET.pdf)\]
 
-* Emmanouil Theofanis Chourdakis and Joshua D. Reiss, "A machine learning approach to application of intelligent artificial reverberation," *Journal of the Audio Engineering Society*, 65(1/2), January/February 2017. 
+[5] Emmanouil Theofanis Chourdakis and Joshua D. Reiss, “A machine learning approach to application of intelligent artificial reverberation,” *Journal of the Audio Engineering Society*, vol. 65, January/February 2017. 
 
-* Mehri, Soroush, Kundan Kumar, Ishaan Gulrajani, Rithesh Kumar, Shubham Jain, Jose Sotelo, Aaron Courville, and Yoshua Bengio. "SampleRNN: An Unconditional End-to-End Neural Audio Generation Model." *5th International Conference on Learning Representations (ICLR 2017)*, April 2017. \[[pdf](https://arxiv.org/pdf/1612.07837)\]
+[6] Brecht De Man, Kirk McNally and Joshua D. Reiss, “Perceptual Evaluation and Analysis of Reverberation in Multitrack Music Production,” *Journal of the Audio Engineering Society*, vol. 65, January/February 2017. 
+
+[7] Mehri, Soroush, Kundan Kumar, Ishaan Gulrajani, Rithesh Kumar, Shubham Jain, Jose Sotelo, Aaron Courville, and Yoshua Bengio. "SampleRNN: An Unconditional End-to-End Neural Audio Generation Model." *5th International Conference on Learning Representations (ICLR 2017)*, April 2017. \[[pdf](https://arxiv.org/pdf/1612.07837)\]
