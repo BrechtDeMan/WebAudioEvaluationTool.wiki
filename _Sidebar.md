@@ -14,6 +14,8 @@
 
 [[Test_create tool]]
 
+[[Pooling tests]]
+
 # Running a test
 [[Local test]]
 
