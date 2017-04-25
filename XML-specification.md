@@ -223,7 +223,8 @@ For instance, `<commentboxprefix>Please describe fragment </commentboxprefix>` w
 The `interface` node (when child of a `<page>`, see [Interface (global)](#interface-global-interface) above for the `<setup>` interface node!) specifies any interface specific options and test parameters. It has an optional `name` attribute used to set the various axis names (where applicable), such as the multi-axis APE interface. Specifying multiple interface nodes in a `<page>` node will introduces multiple axes where applicable, otherwise only the first `<interface>` node will be used and the rest ignored. Use this `name` attribute to retrieve the rating values, comments and metrics associated with the specified interface. If no names are given, you can still use the automatically given `interface-id`, which is the interface index starting at 0 and corresponding to the order in which the rating scales appear.
 
 The node has the following children, note the order these must appear in is as follows:
-* `title`: Optional, maximum 1 occurence. The text content specifies the name of the axis as shown to the test participants. 
+* `title`: Optional, maximum 1 occurrence. The text content specifies the name of the axis as shown to the test participants. 
+* `image`: Optional, maximum 1 occurrence. Show a static, on-page image to associate with the test page / axis. The test must be a URL to the image file.
 * `interfaceoption`: Optional, any number. Specifies the interface options as specified in [Interface (global)](#interface-global-interface), which will then be applied to this page only. 
 * `scales`: Optional, maximum 1 occurence. Contains `<scalelabel>` nodes which define the displayed scales. 
 
@@ -246,6 +247,7 @@ Appear as children of the page node. Each of these specify an individual interfa
 * `alwaysInclude`: boolean, optional. If the parent `<page>` node has `poolSize` set, you can enforce the element to always be selected by setting `alwaysInclude` to true. Default is false.
 * `preSilence`: float greater than or equal to 0.0, optional. Add a portion of silence to all elements in the page at the beginning of the buffer in seconds. Supercedes any other value. Default is 0.0s.
 * `postSilence`: float greater than or equal to 0.0, optional. Add a portion of silence to all elements in the test at the end of the buffer in seconds. Supersedes any other value. Default is 0.0s.
+* `image`: url string, optional. An image to display when the fragment is playing.
 
 ## Comment question (`<commentquestion>`)
 
