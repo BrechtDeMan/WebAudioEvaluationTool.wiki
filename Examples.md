@@ -23,6 +23,7 @@ Where possible we are also keen to include it in the list below, when seeking pa
 **Note: these tests use some past version of the Web Audio Evaluation Tool and may therefore exhibit old bugs or not feature new functionality.**
 
 ## Active
+* [Bass playing difficulty](http://goo.gl/Jq9sAQ) - Perceived difficulty of bass guitar parts, by Callum Goddard at Queen Mary University of London. 
 * [Musical balance](http://dmtlab.bcu.ac.uk/nickjillings/listening/balance/test.html?url=tests/balance.xml) - Preference of relative levels of musical instruments, by Nick Jillings at Birmingham City University (15-20 minutes). 
 * [Perception of vocal processing](https://selene.hud.ac.uk/sengapm/webaudioevaluationtool/test.html?url=tests/apmtest_web.xml) - Evaluation of sonic properties of vocal processing in the context of a mix, by Austin Moore at the University of Huddersfield. 
 * ["Sonic Signatures" - Online evaluation of music mixes](http://webprojects.eecs.qmul.ac.uk/bdm30/mixevaluation1.2/test.html?url=salford.xml) - Investigation into the nature of quality perception in mixes of contemporary music, by Alex Wilson from the University of Salford and Brecht De Man from Queen Mary University of London. **Win £30 in Amazon vouchers.**
