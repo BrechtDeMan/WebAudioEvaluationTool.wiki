@@ -12,7 +12,7 @@ Crucial to almost every kind of experiment design, randomisation is embedded at 
 
 Make sure to switch these options on if you need it. 
 
-#Pooling
+# Pooling
 
 For the page pooling, you have to place all of your pages inside one XML and store it at tests/pool.xml. Then use the url attribute on the page loading to request php/pool.php. This will trigger the automatic scanning of your saves folder to create a test of a subset of pages. You set the number of pages to present by setting the poolSize attribute of the <setup> node.
 
