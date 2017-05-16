@@ -28,9 +28,9 @@ Almost any participant action can be logged with a time stamp, including
 This data can then be used for any purpose, as well as visualised automatically with e.g. the `timeline_view_movement.py` script, as follows: 
 
 ![Timeline](https://github.com/BrechtDeMan/WebAudioEvaluationTool/blob/master/docs/WAC2016/img/timeline.png)
-
-
-# In-browser analysis
+ 
+ 
+# Analysis in the browser
 
 The XML results files provide a convenient data structure which can be used in virtually any data processing workflow. However, those who are satisfied with a simple box plot, pie chart, or confidence interval display of test results, can visualise all results within the browser. Additionally, some Python scripts are included to quickly generate graphs. 
 
