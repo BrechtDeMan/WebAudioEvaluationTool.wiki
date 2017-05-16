@@ -7,13 +7,33 @@ To set the interface style for the whole test, set the attribute of the `setup` 
 This section describes the different templates available in the Interfaces folder (`./interfaces`), 
 
 * **Blank** Use this template to start building your own, custom interface (JavaScript and CSS). 
+
 * **AB** Performs a pairwise comparison, but supports n-way comparison (in the example we demonstrate it performing a 7-way comparison).
+
+![AB](https://raw.githubusercontent.com/BrechtDeMan/WebAudioEvaluationTool/master/docs/Instructions/img/interface-AB.png)
+
 * **ABX** Like AB, but with an unknown sample X which has to be identified as being either A or B. 
+![ABX](https://raw.githubusercontent.com/BrechtDeMan/WebAudioEvaluationTool/master/docs/Instructions/img/interface-ABX.png)
+
 * **APE** The APE interface is based on [[1](#references)], and consists of one or more axes, each corresponding with an attribute to be rated, on which markers are placed. As such, it is a multiple stimulus interface where (for each dimension or attribute) all elements are on one axis so that they can be maximally compared against each other, as opposed to rated individually or with regards to a single reference. It also contains an optional text box for each element, to allow for clarification by the subject, tagging, and so on. 
+
+![APE](https://raw.githubusercontent.com/BrechtDeMan/WebAudioEvaluationTool/master/docs/Instructions/img/interface-ape.png)
+
 * **Discrete** Each audio element is given a discrete set of values based on the number of slider options specified. For instance, Likert specifies 5 values and therefore each audio element must be one of those 5 values.
+
+![Discrete](https://raw.githubusercontent.com/BrechtDeMan/WebAudioEvaluationTool/master/docs/Instructions/img/interface-discrete.png)
+
 * **Horizontal sliders** Creates the same interfaces as MUSHRA except the sliders are horizontal, not vertical.
-* **MUSHRA** This is a straightforward implementation of [[3](#references)], especially common for the rating of audio quality, for instance for the evaluation of audio codecs. This can also operate any vertical slider style test and does not necessarily have to match the MUSHRA specification.
+
+![Horizontal](https://raw.githubusercontent.com/BrechtDeMan/WebAudioEvaluationTool/master/docs/Instructions/img/interface-horizontal.png)
+
+* **MUSHRA-style** This allows a straightforward implementation of [[3](#references)], especially common for the rating of audio quality, for instance for the evaluation of audio codecs. This can also operate any vertical slider style test and does not necessarily have to match the MUSHRA specification.
+
+![MUSHRA-style](https://cloud.githubusercontent.com/assets/4103243/26126328/7f3bf0d8-3a85-11e7-9b49-b71f7ceab834.png)
+
 * **Timeline** Each audio element is presented with a clickable waveform of itself. When clicked on, a comment box is generated tied to the clicked position in the audio stream, allowing comments to be directly tied to a position in the audio. There is no unit or value returned for this but can be used for classification tasks, annotation or even precision/recall style tests.
+
+![Timeline](https://raw.githubusercontent.com/BrechtDeMan/WebAudioEvaluationTool/master/docs/Instructions/img/interface-timeline.png)
 
 # Examples
 
