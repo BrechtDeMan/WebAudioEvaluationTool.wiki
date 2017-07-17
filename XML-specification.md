@@ -195,7 +195,7 @@ The only other type of first level child nodes, `<page>`, tags specify the test 
 * `alwaysInclude`: boolean, optional. If the parent `<setup>` node has `poolSize` set, you can enforce the page to always be selected by setting `alwaysInclude` to true. Default is false. 
 * `preSilence`: decimal greater than or equal to 0.0, optional. Add a portion of silence to all elements in the page at the beginning of the buffer in seconds. Supercedes any value set in `<setup>`. Default is 0.0s. 
 * `postSilence`: decimal greater than or equal to 0.0, optional. Add a portion of silence to all elements in the test at the end of the buffer in seconds. Supercedes any value set in `<setup>`. Default is 0.0s.
-* `position`: integer greater than or equal to 0, optional. Force the page to be placed at a specific position, even after randomisation. Pages with position set will also have `alwaysInclude="true"`. Default is null.
+* `position`: integer greater than or equal to 0, optional. Force the page to be placed at a specific position, even after randomisation. Pages with position set will also have `alwaysInclude="true"`. Default is null. (See [MWE](https://github.com/BrechtDeMan/WebAudioEvaluationTool/issues/191) on issue tracker)
 
 The `<page>` node takes the following child nodes (note that these must appear in this order):
 * `<title>`: Appear once or not at all. 
