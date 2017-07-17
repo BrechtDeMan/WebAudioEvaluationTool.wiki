@@ -249,7 +249,7 @@ Appear as children of the page node. Each of these specify an individual interfa
 * `postSilence`: float greater than or equal to 0.0, optional. Add a portion of silence to all elements in the test at the end of the buffer in seconds. Supersedes any other value. Default is 0.0s.
 * `image`: url string, optional. An image to display when the fragment is playing.
 
-## Comment question (`<commentquestion>`)
+## Comment question (`<commentquestion>`)
 
 As opposed to the audioelement-specific comments (see [Comment box prefix](#comment-box-prefix-commentboxprefix)), these are interface elements which relate to the complete set of stimuli of a certain page. 
 
