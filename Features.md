@@ -148,3 +148,10 @@ Example:
 There are two types of comment boxes which can be presented, those linked to the audio fragments on the page and those which pose a general question. When enabled, there is a comment box below the main interface for every fragment on the page. There is some customisation around the text that accompanies the box, by default the text will read "Comment on fragment" followed by the fragment identifier (the number / letter shown by the interface). This 'prefix' can be modified using the page node `<commentboxprefix>`. The comment box prefix node takes no attribute and the text contained by the node represents the prefix. For instance, if we have a node `<commentboxprefix> Describe fragment </commentboxprefix>`, then the interface will show "Describe fragment" followed by the identifier (the marker label).
 
 The second type of comment box is slightly more complex because it can handle different types of response data. These are called 'comment questions' because they are located in the comment section of the test but pose a specific question, not related to any individual stimulus.
+
+# Sort stimuli
+Rating interfaces (MUSHRA, Horizontal, Discrete, ...) can have an optional 'Sort' button that rearranges the stimuli so that they appear in increasing order of subject rating. 
+
+![Sort function MUSHRA](https://pbs.twimg.com/media/DHV3ByrXsAAa7s-.png:large)
+
+The APE interface requires you to drag the stimuli in order yourself, so the sorting functionality is redundant there. 
