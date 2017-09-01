@@ -155,3 +155,7 @@ Rating interfaces (MUSHRA, Horizontal, Discrete, ...) can have an optional 'Sort
 ![Sort function MUSHRA](https://pbs.twimg.com/media/DHV3ByrXsAAa7s-.png:large)
 
 The APE interface requires you to drag the stimuli in order yourself, so the sorting functionality is redundant there. 
+
+# Custom file names
+
+Append `&saveFilenamePrefix=somecustomname` to the test URL to save files as `somecustomname-[randomstring].xml` instead of `save-[randomstring].xml`. This allows to distinguish between different tests, different participants, or different locations, without looking at the content of the XML files. 
