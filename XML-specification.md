@@ -67,38 +67,64 @@ The `<setup>` node takes the following child nodes, note these must appear in th
 
 ## Survey (`<survey>`)
 
-A survey can appear at the very start and/or end of the test, as well as at the start and/or end of any page (in case the `<page>` node has a `<survey>` child). It has only one attribute, `location`, which can be set to `"before"` or `"after"`. It also takes children in the form of `<surveyentry>` nodes, of which there can be any number.
+A survey can appear at the very start and/or end of the test, as well as at the start and/or end of any page (in case the `<page>` node has a `<survey>` child). It has only one attribute, `location`, which can be set to `"before"` or `"after"`. There are several types of node which you can use:
+* `<surveystatement>` - Display a statement to the participant
+* `<surveyquestion>` - Ask a question and receive the response as text
+* `<surveyradio>` - Give the user several options and ask them to pick only one
+* `<surveycheckbox>` - Give the user several options, the user can select multiple
+* `<surveynumber>` - Ask a question and with a number box
+* `<surveyslider>` - Display a number slider
+* `<surveyvideo>` - Display a video player
+* `<surveyyoutube>` - Link to an embedded youtube URL player
 
-These `<surveyentry>` nodes have the following attributes, which vary depending on the survey question type wanted:
+Each node has the following attributes:
 * `id`: ID, mandatory. Must be unique across the entire XML, used to identify the response in the results.
-* `type`: String, mandatory. Must be one of the following: statement, question, check- box, radio or number. This defines the type to show.
 * `mandatory`: Boolean, optional. Defines if the survey must have a response or not. Does not apply to statements. Default is false.
-* `min`: Number, optional. The minimum valid response. Only applies when `type="number"`.
-* `max`: Number, optional. The maximum valid response. Only applies when `type="number"`.
-* `boxsize`: String, optional. Only applies when `type="question"` and must be one of the following: `normal` (default), `small`, `large` or `huge`.
+* 'minWait': Number, optional. Prevent progressing until the number of seconds defined has elapsed. Default is zero seconds.
+
+* `<surveyquestion>`:
+    * `boxsize`: String, optional. Only applies when `type="question"` and must be one of the following: `normal` (default), `small`, `large` or `huge`.
+
+* `<surveycheckbox>`:
+    * `min`: Number, optional. The minimum number to select before progressing. Default is 0
+    * `max`: Number, optional. The maximum number that can be selected to progress. Default is length of options.
+    * `randomise`: Boolean, optional. If true, randomise the order of the options in the list. Default is false
+
+* `<surveyradio>`:
+    * `randomise`: Boolean, optional. If true, randomise the order of the options in the list. Default is false
+
+* `<surveynumber>`, `<surveyslider>`:
+    * `min`: Number, optional. The minimum valid response.
+    * `max`: Number, optional. The maximum valid response.
+
+* `<surveyvideo>`, `<surveyyoutube>`:
+    * `url`: String, mandatory: The URL of the video resource.
 
 The nodes have the following children, which vary depending on the survey type wanted.
 * `<statement>`: Must appear only once. Its text content specifies the text to appear as the statement or question for the user to respond to.
-* `<option>`: Only valid if the parent node has the attribute type set to `checkbox` or `radio`. Has attribute `name` to identify the selected option in the results. The text content is the text to show next to the radio/checkbox.
+* `<option>`: Only valid if the parent node is `surveycheckbox` or `surveyradio`. Has attribute `name` to identify the selected option in the results. The text content is the text to show next to the radio/checkbox.
 
 #### Example survey node in configuration file
 ```
-<survey location="after">
-    <surveyentry type="statement" id="thankyou">
-        <statement>Thank you for taking this test. Please fill out this very short survey.</statement>
-    </surveyentry>
-    <surveyentry type="question" id="subject" mandatory="true" boxsize="small">
+<survey location="before">
+    <surveyquestion id="sessionId" mandatory="true">
         <statement>Please enter your name.</statement>
-    </surveyentry>
-    <surveyentry type="number" id="age" min="0">
-        <statement>Please enter your age (example non-mandatory number question)</statement>
-    </surveyentry>
-    <surveyentry type="radio" id="rating">
-        <statement>Please assess your hearing acuity</statement>
-        <option name="excellent">Excellent</option>
-        <option name="soso">Minor impairments</option>
-        <option name="nope">Completely deaf</option>
-    </surveyentry>
+        <conditional check="equals" value="John" jumpToOnPass="test-intro" jumpToOnFail="checkboxtest" />
+    </surveyquestion>
+    <surveycheckbox id="checkboxtest" mandatory="true" min="2" max="4" randomise="true">
+        <statement>Please select with which activities you have any experience (example checkbox question)</statement>
+        <option name="musician">Playing a musical instrument</option>
+        <option name="soundengineer">Recording or mixing audio</option>
+        <option name="developer">Developing audio software</option>
+        <option name="hwdesigner">Designing or building audio hardware</option>
+        <option name="researcher">Research in the field of audio</option>
+    </surveycheckbox>
+    <surveyquestion id="instrument" mandatory="false">
+        <statement>What instrument did you play</statement>
+    </surveyquestion>
+    <surveystatement id="test-intro">
+        <statement>This is an example of an 'APE'-style test, with two pages, using the test stimuli in 'example_eval/'.</statement>
+    </surveystatement>
 </survey>
 ```
 
