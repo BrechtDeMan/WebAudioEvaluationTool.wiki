@@ -9,23 +9,28 @@ The general structure (with number of occurrences of each node) is as follows:
 <?xml version="1.0" encoding="utf-8"?>
 <waet xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="test-schema.xsd">
     <setup>
+        <exitText><\exitText>
         <survey></survey>                     (0-2)
         <metric></metric>
         <interface></interface>
     </setup>
     <page>                                    (1 or more)
-        <commentboxprefix></commentboxprefix> (0-1)
-        <interface></interface>
+        <title></title>                       
+        <commentboxprefix></commentboxprefix>
+        <interface></interface>               (1 or more)
         <audioelement />                      (1 or more)
-        <commentquestion></commentquestion>   (any number)
+        <commentquestions></commentquestions>
         <survey></survey>                     (0-2)
     </page>
 </waet>
 ```
 
+Each element occurs 0 or 1 times, unless otherwise specified. 
+
 #### Table of contents
 * [Root (`<waet>`)](#root-waet)
     * [Setup (`<setup>`)](#setup-setup)
+        * [Exit text (`<exitText>`)](#exit-text-exittext)
         * [Survey (`<survey>`)](#survey-survey)
         * [Metric (`<metric>`)](#metric-metric)
         * [Interface (global) (`<interface>`)](#interface-global-interface)
@@ -34,7 +39,7 @@ The general structure (with number of occurrences of each node) is as follows:
         * [Comment box prefix (`<commentboxprefix>`)](#comment-box-prefix-commentboxprefix)
         * [Interface (page) (`<interface>`)](#interface-page-interface)
         * [Audio Element (`<audioelement>`)](#audio-element-audioelement)
-        * [Comment question (`<commentquestion>`)](#comment-question-commentquestion)
+        * [Comment questions (`<commentquestions>`)](#comment-questions-commentquestions)
         * [Survey (page) (`<survey>`)](#survey-page-survey)
 
 
@@ -64,6 +69,10 @@ The `<setup>` node takes the following child nodes, note these must appear in th
 * [`<survey>`](#survey-survey): Optional, maximum 2 occurrences. 
 * [`<metric>`](#metric-metric): Must appear exactly once.
 * [`<interface>`](#interface-global-interface): Must appear exactly once.
+
+## Exit text (`<exitText>`)
+
+This tag simply contains the text which is shown to indicate successful submission at the very end of the test. If the tag is not present, the default exit message ('Thank you!') is shown. 
 
 ## Survey (`<survey>`)
 
@@ -275,22 +284,33 @@ Appear as children of the page node. Each of these specify an individual interfa
 * `postSilence`: float greater than or equal to 0.0, optional. Add a portion of silence to all elements in the test at the end of the buffer in seconds. Supersedes any other value. Default is 0.0s.
 * `image`: url string, optional. An image to display when the fragment is playing.
 
-## Comment question (`<commentquestion>`)
+## Comment questions (`<commentquestions>`)
 
-As opposed to the audioelement-specific comments (see [Comment box prefix](#comment-box-prefix-commentboxprefix)), these are interface elements which relate to the complete set of stimuli of a certain page. 
+As opposed to the audioelement-specific comments (see [Comment box prefix](#comment-box-prefix-commentboxprefix)), these are containers for  `commentquestion`, `commentradio`, and `commentcheckbox` elements, and relate to the complete set of stimuli of a certain page. 
 
-They can be a simple free-field text form, like the audioelement-specific comments, but also a radio button or check box question (see the [Survey section](#survey-survey) for options and syntax). 
-
-For instance, a possible comment question element could be
+For instance, a possible `commentquestions` element could be
 
 ```
-<commentquestion id="incommon" type="checkbox">
-    <statement>What do these stimuli have in common?</statement>
-    <option name="timbre">They have similar timbre</option>
-    <option name="pitch">They have similar pitch</option>
-    <option name="loudness">They have similar loudness</option>
-    <option name="none">None of the above</option>
-</commentquestion>
+<commentquestions>
+    <commentquestion id='difficulty'>
+        <statement>Did you find this task challenging?</statement>
+    </commentquestion>
+    <commentradio id="preference">
+        <statement>Please enter your overall preference</statement>
+        <option name="worst">Very Bad</option>
+        <option name="bad"></option>
+        <option name="OK">OK</option>
+        <option name="Good"></option>
+        <option name="Great">Great</option>
+    </commentradio>
+    <commentcheckbox id="character">
+        <statement>Please describe the overall character</statement>
+        <option name="funky">Funky</option>
+        <option name="mellow">Mellow</option>
+        <option name="laidback">Laid back</option>
+        <option name="heavy">Heavy</option>
+    </commentcheckbox>
+</commentquestions>
 ```
 
 
