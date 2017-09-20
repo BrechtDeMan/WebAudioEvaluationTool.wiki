@@ -235,10 +235,10 @@ The only other type of first level child nodes, `<page>`, tags specify the test 
 The `<page>` node takes the following child nodes (note that these must appear in this order):
 * `<title>`: Appear once or not at all. 
 * `<commentboxprefix>`: Appear once or not at all. 
-* `<interface>`: Must appear only once.
+* `<interface>`: Minimum of 1. 
 * `<audioelement>`: Minimum of 1. 
-* `<commentquestion>`: Any number, including 0. 
-* `<survey>`: Minimum of 0, max of 2 occurrences. 
+* `<commentquestions>`: Appear once or not at all. 
+* `<survey>`: Minimum of 0, maximum of 2 occurrences (i.e before and/or after). 
 
 ## Title (`<title>`)
 
