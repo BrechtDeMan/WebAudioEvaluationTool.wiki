@@ -31,6 +31,10 @@ This section describes the different templates available in the Interfaces folde
 
 ![MUSHRA-style](https://cloud.githubusercontent.com/assets/4103243/26126328/7f3bf0d8-3a85-11e7-9b49-b71f7ceab834.png)
 
+* **Ordinal** Drag and drop the different stimuli in some order. 
+
+![Ordinal](https://www.researchgate.net/profile/Nicholas_Jillings/project/Web-Audio-Evaluation-Tool/attachment/595cfaa71042bf83f34c8394/AS:512771679887360@1499265703190/image/ordinal.png)
+
 * **Timeline** Each audio element is presented with a clickable waveform of itself. When clicked on, a comment box is generated tied to the clicked position in the audio stream, allowing comments to be directly tied to a position in the audio. There is no unit or value returned for this but can be used for classification tasks, annotation or even precision/recall style tests.
 
 ![Timeline](https://raw.githubusercontent.com/BrechtDeMan/WebAudioEvaluationTool/master/docs/Instructions/img/interface-timeline.png)
