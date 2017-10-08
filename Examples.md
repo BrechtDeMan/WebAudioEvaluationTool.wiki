@@ -9,6 +9,7 @@ These all use the test stimuli (of a [woman saying numbers from zero to nine](ht
 * [APE_example](http://webprojects.eecs.qmul.ac.uk/bdm30/master/test.html?url=tests/examples/APE_example.xml) - a multiple stimulus, single axis per attribute test based on the [APE](http://www.aes.org/e-lib/browse.cfm?elib=17160) standard. 
 * [horizontal_example](http://webprojects.eecs.qmul.ac.uk/bdm30/master/test.html?url=tests/examples/horizontal_example.xml) - a listening test with one horizontal slider per stimulus.
 * [mushra_example](http://webprojects.eecs.qmul.ac.uk/bdm30/master/test.html?url=tests/examples/mushra_example.xml) - a [MUSHRA style](https://en.wikipedia.org/wiki/MUSHRA) test interface, with one vertical slider per stimulus.
+* [ordinal_example](http://webprojects.eecs.qmul.ac.uk/bdm30/master/test.html?url=tests/examples/ordinal_example.xml) - a multi-stimulus ranking interface.
 * [radio_example](http://webprojects.eecs.qmul.ac.uk/bdm30/master/test.html?url=tests/examples/radio_example.xml) - a [Likert](https://en.wikipedia.org/wiki/Likert_scale) interface, with one array of radio buttons per stimulus.
 * [timeline](http://webprojects.eecs.qmul.ac.uk/bdm30/master/test.html?url=tests/examples/timeline.xml) - a waveform annotation task.
 
