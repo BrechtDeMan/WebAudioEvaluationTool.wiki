@@ -24,6 +24,7 @@ Where possible we are also keen to include it in the list below, when seeking pa
 **Note: these tests use some past version of the Web Audio Evaluation Tool and may therefore exhibit old bugs or not feature new functionality.**
 
 ## Active
+* [Synth timbre](http://study.eddiewade.com/) - Timbral perception of musical synthetic sounds, by Eddie Wade at Queen Mary University of London.
 * [Bass playing difficulty](http://goo.gl/Jq9sAQ) - Perceived difficulty of bass guitar parts, by Callum Goddard at Queen Mary University of London. 
 * [Musical balance](http://dmtlab.bcu.ac.uk/nickjillings/listening/balance/test.html?url=tests/balance.xml) - Preference of relative levels of musical instruments, by Nick Jillings at Birmingham City University (15-20 minutes). 
 * [Perception of vocal processing](https://selene.hud.ac.uk/sengapm/webaudioevaluationtool/test.html?url=tests/apmtest_web.xml) - Evaluation of sonic properties of vocal processing in the context of a mix, by Austin Moore at the University of Huddersfield. 
