@@ -14,7 +14,7 @@ When Python is available, the scripts in the `/python/` folder can be run on all
 
 Produces a folder per page, containing one CSV file per audio element, containing one row per subject (who evaluated this audio element). A row consists of the file name, the rating value, and the comment. If the comment box has been left empty, the row is still included but the comment field is blank. 
 
-## evaluation_stats.py
+## evaluation_stats.py
 
 Lists basic information about the test result files:
 
@@ -26,33 +26,32 @@ Lists basic information about the test result files:
 - average time spent per page
 - average time spent per page ID
 - average time spent per first, second, third, ... appearing page (same as previous if order is not randomised)
-
-
-## generate_report.py
+ 
+## generate_report.py
 
 A more elaborate version of evaluation_stats.py, this function generates a PDF (depends on pdfTeX) with an enumeration of the result files, general statistics, box plots of results, demographic information (e.g. age, platform or browser used), and a timeline for each page and each subject (see timeline_view_movement.py). 
 
-## score_parser.py
+## score_parser.py
 
 Extracts scores from the result files and writes it to CSV (comma separated values) files. A 'ratings/' folder is created in the folder in which the result XMLs are located (`/saves/` by default). For each 'page', a CSV file is created, where each row represents a subject (XML file) and each column corresponds to an audio element which is part of that page. 
 
-## score_plot.py
+## score_plot.py
 
 Takes the CSV files extracted by score_parser.py, and creates a plot (box, confidence or scatter plot depending on the arguments) from the ratings. One plot per page is created in the same 'ratings/' folder. 
 
 Uses matplotlib, numpy and scipy (free Python libraries). 
 
-## survey_parser.py
+## survey_parser.py
 
 Creates a text file for each subject containing the results to their responses. 
 
-## timeline_view.py
+## timeline_view.py
 
 Creates a timeline of when the various fragments are played, and for how long. 
 
 Uses matplotlib (free Python library). 
 
-## timeline_view_movement.py
+## timeline_view_movement.py
 
 As above, but the lines representing the fragments show how they are moved with regards to the rating scale (Y axis on the plot), and when they are auditioned (red portions of the various lines). 
 
