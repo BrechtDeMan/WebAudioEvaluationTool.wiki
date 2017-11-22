@@ -89,7 +89,7 @@ A survey can appear at the very start and/or end of the test, as well as at the 
 Each node has the following attributes:
 * `id`: ID, mandatory. Must be unique across the entire XML, used to identify the response in the results.
 * `mandatory`: Boolean, optional. Defines if the survey must have a response or not. Does not apply to statements. Default is false.
-* 'minWait': Number, optional. Prevent progressing until the number of seconds defined has elapsed. Default is zero seconds.
+* `minWait`: Number, optional. Prevent progressing until the number of seconds defined has elapsed. Default is zero seconds.
 
 * `<surveyquestion>`:
     * `boxsize`: String, optional. Only applies when `type="question"` and must be one of the following: `normal` (default), `small`, `large` or `huge`.
