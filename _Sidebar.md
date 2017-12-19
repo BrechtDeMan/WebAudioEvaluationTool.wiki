@@ -5,7 +5,7 @@
 
 [[Features]]
 
-[[Examples)]]
+[[Examples]]
 
 # Test design
 [[Interfaces]]
