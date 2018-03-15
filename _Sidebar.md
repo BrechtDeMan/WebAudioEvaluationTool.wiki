@@ -1,30 +1,13 @@
 # Overview
-[[Quick start]]
+[[Install PCF Small Footprint]]
 
-[[Browser benefits]]
+[[GCP Console]]
 
-[[Features]]
+[[Login to Ops Manager]]
 
-[[Examples]]
+[[Login to Apps Manager]]
 
-# Test design
-[[Interfaces]]
+[[SSH into Jumpbox]]
 
-[[XML specification]]
+[[SSH tunnel into jumpbox]]
 
-[[Test_create tool]]
-
-[[Pooling tests]]
-
-# Running a test
-[[Local test]]
-
-[[Remote test]]
-
-[[Sample rate]]
-
-# Other
-
-[[Analysis and diagnostics]]
-
-[[Troubleshooting]]
