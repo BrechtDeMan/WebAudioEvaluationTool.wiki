@@ -7,7 +7,7 @@
 
 [[Examples]]
 
-# Test design
+## Test design
 [[Interfaces]]
 
 [[XML specification]]
