@@ -11,7 +11,7 @@ These all use the test stimuli (of a [woman saying numbers from zero to nine](ht
 * [mushra_example](http://webprojects.eecs.qmul.ac.uk/bdm30/master/test.html?url=tests/examples/mushra_example.xml) - a [MUSHRA style](https://en.wikipedia.org/wiki/MUSHRA) test interface, with one vertical slider per stimulus.
 * [ordinal_example](http://webprojects.eecs.qmul.ac.uk/bdm30/master/test.html?url=tests/examples/ordinal_example.xml) - a multi-stimulus ranking interface.
 * [radio_example](http://webprojects.eecs.qmul.ac.uk/bdm30/master/test.html?url=tests/examples/radio_example.xml) - a [Likert](https://en.wikipedia.org/wiki/Likert_scale) interface, with one array of radio buttons per stimulus.
-* [timeline](http://webprojects.eecs.qmul.ac.uk/bdm30/master/test.html?url=tests/examples/timeline.xml) - a waveform annotation task.
+* [timeline_example](http://webprojects.eecs.qmul.ac.uk/bdm30/master/test.html?url=tests/examples/timeline_example.xml) - a waveform annotation task.
 
 
 # Spotted in the wild
