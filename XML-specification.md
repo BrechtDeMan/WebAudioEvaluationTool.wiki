@@ -63,7 +63,7 @@ The first child node, `<setup>`, specifies any one-off and global parameters. It
 * `crossFade`: decimal greater than or equal to 0.0, optional. Define the crossFade between fragments when clicked, in seconds. Default is 0.0s.
 * `preSilence`: decimal greater than or equal to 0.0, optional. Add a portion of silence to all elements in the test at the beginning of the buffer, in seconds. Default is 0.0s.
 * `postSilence`: decimal greater than or equal to 0.0, optional. Add a portion of silence to all elements in the test at the end of the buffer, in seconds. Default is 0.0s.
-* `playOne`: boolean, optional. Only allow playback of one fragment at a time in its entirety.
+* `playOne`: boolean, optional. Only allow playback of one fragment at a time in its entirety. Will stop synchronous from working.
 
 The `<setup>` node takes the following child nodes, note these must appear in this order:
 * [`<survey>`](#survey-survey): Optional, maximum 2 occurrences. 
@@ -217,7 +217,7 @@ The only other type of first level child nodes, `<page>`, tags specify the test 
 * `randomiseOrder`: Boolean, optional. If true the audio fragments are presented randomly rather than the order specified. Default is false.
 * `repeatCount`: non-negative integer, optional. Specify the number of times to repeat the test page (re-present). Each presentation will appear as an individual page in the results. Default is 0.
 * `loop`: Boolean, optional. If true, the audio elements will loop to the beginning when reaching the end of the fragment. Default is false.
-* `synchronous`: Boolean, optional. If true, the audio elements will play synchronously with each other. This means that if sample A is at 5.1 seconds when sample B is clicked, sample B will start playing immediately from 5.1 seconds as well. If the samples are similar, this results in seamless crossover between the different versions. Default is false.
+* `synchronous`: Boolean, optional. If true, the audio elements will play synchronously with each other. This means that if sample A is at 5.1 seconds when sample B is clicked, sample B will start playing immediately from 5.1 seconds as well. If the samples are similar, this results in seamless crossover between the different versions. Stopped from working if [`playOne`](#setup) is true. Default is false. 
 * `loudness`: non-positive integer, optional. Set the LUFS target value for this page. Supersedes the `<setup>` loudness attribute for this page. 
 * `label`: enumeration, optional. Set the label to one of the following 
     * `default`: The default by the interface (Default if undefined)
