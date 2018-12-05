@@ -3,6 +3,8 @@
 
 [Browser benefits](Browser-benefits)
 
+[Examples](Examples)
+
 [Features](Features)
 
 # Test Design
@@ -16,6 +18,8 @@
 [Local test](Local-test)
 
 [Remote test](Remote-test)
+
+[Pooling tests](Pooling-tests)
 
 [Sample rate](Sample-rate)
 
