@@ -23,7 +23,6 @@ Where possible we are also keen to include it in the list below, when seeking pa
 
 **Note: these tests use some past version of the Web Audio Evaluation Tool and may therefore exhibit old bugs or not feature new functionality.**
 
-## Active
 * [Perceptual Test on Synthesizer Sounds](http://synthsounds.eu/test.php?url=study/perceptual_synth.xml) - The perceptual test consists in listening to synthesizer sounds of about 2 seconds and describing them verbally (written form). 20 audio samples to annotate will be presented successively, by Fanny Roche of GIPSA lab, Grenoble INP.
 * [Natural sound generation](http://php-will.apps.devcloud.eecs.qmul.ac.uk/waet/natural_sounds.html) - Examining techniques for computationally generating everyday, non-music, non-speech sounds such as the wind howling or floorboards creaking, by William Wilkinson at Queen Mary University of London.
 * [Synth timbre](http://study.eddiewade.com/) - Timbral perception of musical synthetic sounds, by Eddie Wade at Queen Mary University of London.
@@ -32,9 +31,6 @@ Where possible we are also keen to include it in the list below, when seeking pa
 * [Perception of vocal processing](https://selene.hud.ac.uk/sengapm/webaudioevaluationtool/test.html?url=tests/apmtest_web.xml) - Evaluation of sonic properties of vocal processing in the context of a mix, by Austin Moore at the University of Huddersfield. 
 * ["Sonic Signatures" - Online evaluation of music mixes](http://webprojects.eecs.qmul.ac.uk/bdm30/mixevaluation1.2/test.html?url=salford.xml) - Investigation into the nature of quality perception in mixes of contemporary music, by Alex Wilson from the University of Salford and Brecht De Man from Queen Mary University of London. **Win £30 in Amazon vouchers.**
 * [Commentary balance in noisy environments](http://homepages.cs.ncl.ac.uk/t.walton3/WAET/test.html?url=ts.xml) - Investigating preference of background-foreground audio object balance in the presence of environmental noise. PhD research by Tim Walton from Newcastle University and BBC Research and Development. **Win two £50 Amazon vouchers.**
-
-## Recent
-
 * [Evaluation of mixes](http://webprojects.eecs.qmul.ac.uk/bdm30/mixevaluation/test.html?url=CC.xml) - Subjective rating and description of different mixes of the same song for PhD research undertaken by [Brecht De Man](http://www.brechtdeman.com) at Queen Mary University of London [6]. Every test is a random selection of four songs without copyright restrictions from the dataset. Raw tracks, mixes, and Digital Audio Workstation files can be found on the [Open Multitrack Testbed](http://multitrack.eecs.qmul.ac.uk).
 * [Automatic reverb](http://webprojects.eecs.qmul.ac.uk/adan/WebAudioEvaluationTool/test.html?url=tests/APE_reverbTest.xml) - Evaluation of an automated reverberation effect by Adán L. Benito Temprano at Queen Mary University of London. 
 * [Realism of sound synthesis](http://webprojects.eecs.qmul.ac.uk/djm31/SynthEval/test.html?url=exper.xml) - evaluate the realism of these synthesised sound effects, an experiment by David Moffat from Queen Mary University of London. 
