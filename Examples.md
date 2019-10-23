@@ -23,6 +23,7 @@ Where possible we are also keen to include it in the list below, when seeking pa
 
 **Note: these tests use some past version of the Web Audio Evaluation Tool and may therefore exhibit old bugs or not feature new functionality.**
 
+* [Perception of Punch](https://selene.hud.ac.uk/u1364292/punch/entry_questionnaire.html) - 15 minute text, with 100 short samples to give an absolute score for punch, one-by-one. Participants have the option to enter a prize draw for a £50 (or equivalent) Amazon gift voucher!
 * [Perceptual Test on Synthesizer Sounds](http://synthsounds.eu/test.php?url=study/perceptual_synth.xml) - The perceptual test consists in listening to synthesizer sounds of about 2 seconds and describing them verbally (written form). 20 audio samples to annotate will be presented successively, by Fanny Roche of GIPSA lab, Grenoble INP.
 * [Natural sound generation](http://php-will.apps.devcloud.eecs.qmul.ac.uk/waet/natural_sounds.html) - Examining techniques for computationally generating everyday, non-music, non-speech sounds such as the wind howling or floorboards creaking, by William Wilkinson at Queen Mary University of London.
 * [Synth timbre](http://study.eddiewade.com/) - Timbral perception of musical synthetic sounds, by Eddie Wade at Queen Mary University of London.
