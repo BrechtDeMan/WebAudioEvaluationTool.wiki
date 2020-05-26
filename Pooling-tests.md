@@ -33,7 +33,7 @@ This uses the same approach as the above, but the Python / PHP server will manag
 To use this feature, do the following steps:
 1. Save your XML as '/tests/pool.xml'.
 2. Make sure to set the `poolSize` attribute in the `<setup>` node.
-3. Enter the correct URL: `/test.html?url=/php/pool.php`
+3. Enter the correct URL: `/test.html?url=php/pool.php`
 
 ## Pool of tests
 
