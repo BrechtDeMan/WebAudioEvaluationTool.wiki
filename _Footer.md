@@ -1,1 +1,1 @@
-Anything unclear or inaccurate? Please let us know at brecht.deman@bcu.ac.uk.
+Anything unclear or inaccurate? Please let us know at mail@brechtdeman.com
