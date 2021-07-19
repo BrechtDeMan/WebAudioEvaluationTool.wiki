@@ -1,29 +1,7 @@
-# Overview
-### [Quick start](Quick-start)	 
+# Plan i program for QA education course
+### [Set of the skills needed for QA position](https://github.com/ATLANTBH/abh-qa-academy/wiki/QA-responsibilities,-skills-and-terminology#set-of-the-skills-needed-for-qa-position)
+### [People and responsibilities](https://github.com/ATLANTBH/abh-qa-academy/wiki/Plan-and-program-for-QA-education-course#people-and-responsibilities)
 
- [Examples](Examples)
-
- [Features](Features)	
-
-# Test Design	
- [Interfaces](Interfaces)
-
- [XML specification](XML-specification)	
-
- [Test_create tool](Test_create-tool)	
-
-# Running a test	
- [Local test](Local-test)	
-
- [Remote test](Remote-test)	
-
- [Pooling tests](Pooling-tests)	
-
- [Sample rate](Sample-rate)	
-
-# Other	
- [Analysis and diagnostics](Analysis-and-diagnostics)	
-
- [Troubleshooting](Troubleshooting)
-
-  
+# Introducing
+### [Short Introducing ABH and teachers](https://github.com/ATLANTBH/abh-qa-academy/wiki/Introducing#short-introducing-abh-and-teachers)
+### [Developer vs. QA job and responsibilities of QA engineer](https://github.com/ATLANTBH/abh-qa-academy/wiki/QA-responsibilities,-skills-and-terminology#developer-vs-qa-job-and-responsibilities-of-qa-engineer)
